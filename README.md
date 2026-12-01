@@ -2,7 +2,7 @@
 
 A map that shows which villages, lodges, bridges and trekking trails in Rasuwa and Langtang sit so close to the river that a flood could reach them.
 
-**Live app:** _add your Streamlit link here_
+**Live app:** https://glof-watch.streamlit.app/
 
 ![Flood exposure map around Syabrubesi](assets/app_map.png)
 
