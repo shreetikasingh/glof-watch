@@ -29,7 +29,8 @@ LAKES = [
     ("GL086476E27861N", "Tsho Rolpa",    "Tama Koshi", "I"),
     ("GL085630E28162N", "Trishuli lake", "Trishuli",   "I"),
     ("GL084485E28488N", "Thulagi",       "Marsyangdi", "I"),
-    ("GL082673E29802N", "Mugu lake",     "Mugu",       "II"),
+      ("GL082673E29802N", "Mugu lake",     "Mugu",       "II"),
+    ("GL085494E28508N", "Kyirong lake (Tibet)", "Trishuli", "II"),
 ]
 
 
