@@ -2,5 +2,8 @@ venv/
 cache/
 __pycache__/
 *.png
+!app_data/*.png
 *.tif
 osm_rasuwa.json
+!assets/*.png
+!assets/*.png

@@ -1,0 +1,1663 @@
+osm_id,name,category,lon,lat,height_above_river_m,zone
+267564995,Somdang,settlement,85.19948,28.18997,2338.4,low
+267678780,Baguwabesi,settlement,84.92778,28.02047,,not near a flood path
+267679554,Kintang Phedi,settlement,84.96671,28.03119,,not near a flood path
+267768922,Potala Guesthouse,lodge / hotel,85.33657,28.16122,30.6,low
+268864226,Betrawati,settlement,85.18595,27.97311,18.8,MODERATE
+269103223,Chhapthok,settlement,84.91659,28.01661,,not near a flood path
+269560821,Korthok,settlement,84.90335,28.02282,,not near a flood path
+269563675,Dharna,settlement,84.99237,28.07615,,not near a flood path
+269567049,Sangyung,settlement,85.01978,28.09366,,not near a flood path
+269567050,Garsyong,settlement,85.02912,28.13383,,not near a flood path
+269567639,Adha,settlement,85.09681,28.18113,,not near a flood path
+269569034,गोठेन,settlement,85.2571,28.15804,1164.9,low
+269569475,Godam,settlement,85.27684,28.15739,904.0,low
+269569477,Bahun Danda,settlement,85.32194,28.16655,735.6,low
+269569692,Sano Bharkhu,settlement,85.31212,28.12978,525.9,low
+279339372,Ranipauwa,settlement,85.23886,27.83252,1342.6,low
+279339374,Mastar,settlement,84.96175,27.81169,41.8,low
+279374585,Adamghat,settlement,84.94295,27.80697,53.8,low
+279374592,Galchhi,settlement,85.00046,27.7974,39.6,low
+601106206,Dursagang,settlement,85.35574,28.13448,1023.0,low
+601450234,Hotel Yak,lodge / hotel,85.36039,28.14264,575.8,low
+601450235,Hotel Tashi Delek,lodge / hotel,85.34028,28.11068,2039.3,low
+601521341,Laurebina,settlement,85.37984,28.0924,2283.8,low
+601521345,Gosainkund,settlement,85.40983,28.08394,3155.5,low
+601594281,Chandanbari,settlement,85.34016,28.11087,2041.7,low
+603104985,Hotel Lake Side,lodge / hotel,85.41002,28.0841,3151.4,low
+603104987,Namaste Hotel & Lodge,lodge / hotel,85.48147,28.03446,2939.7,low
+632389714,Blue Star lodge,lodge / hotel,85.36026,28.14277,589.8,low
+632389750,Gumnachok,settlement,85.44093,28.18148,0.0,HIGH
+632389757,Hotel Ganesh View Lodge,lodge / hotel,85.42108,28.15883,101.3,low
+632389876,Siṅdum,settlement,85.52642,28.21538,57.3,low
+632389884,Rimche,settlement,85.42216,28.15882,84.8,low
+632389890,Mundu,settlement,85.52058,28.21572,59.0,low
+992955542,Rasuwa Gadhi,settlement,85.37778,28.27777,11.6,MODERATE
+992996186,Bolde,settlement,85.79422,27.94297,,not near a flood path
+1078766092,Dobhan,settlement,84.90585,28.29547,,not near a flood path
+1341029341,Chisapani,settlement,85.44839,27.82555,1714.1,low
+1341029381,Chauki Banjyang,settlement,85.49775,27.7642,,not near a flood path
+1343823116,Dolma Guesthouse,lodge / hotel,85.36639,28.14215,372.7,low
+1343823419,Hotel Sky,lodge / hotel,85.33656,28.16207,24.6,MODERATE
+1343823429,Dunche Guest House,lodge / hotel,85.29627,28.11271,726.8,low
+1343823470,Laligurash,lodge / hotel,85.36317,28.11816,1336.6,low
+1343823492,Deurali,lodge / hotel,85.32431,28.10438,1385.2,low
+1547068160,Sherpagaun,settlement,85.39705,28.1625,616.9,low
+1659470421,Kakani,settlement,85.24696,27.81565,1369.3,low
+1772109893,Budhanilkantha,settlement,85.35063,27.76036,,not near a flood path
+1851053694,Jurethum,settlement,85.20943,27.82919,1043.6,low
+1851061582,Dangmai,settlement,85.19445,27.86644,524.2,low
+1851062149,Lauke Barahitan,settlement,85.19326,27.84528,885.6,low
+1869598518,Kajindada,settlement,85.18053,27.86259,447.7,low
+1875033817,Lauke Kotghaderi,settlement,85.19184,27.84917,826.3,low
+1875049159,Lauke,settlement,85.19052,27.84191,822.9,low
+1875573901,Pallo Dangmai,settlement,85.17832,27.85164,394.0,low
+2019307131,Mulkharka,settlement,85.4327,27.77767,,not near a flood path
+2019344035,Hotel Annapurna Mountain View,lodge / hotel,85.44847,27.8254,1714.1,low
+2019345655,Hotel Trekkers paradise and Mountain View Restaurant,lodge / hotel,85.44861,27.82952,1685.2,low
+2019360372,Jhule,settlement,85.49012,27.77494,,not near a flood path
+2140333103,Simle Bazzar,settlement,85.04513,27.75494,159.3,low
+2322395784,Angbu Danda,settlement,85.48129,27.96643,2798.2,low
+2322395786,Hotel Taj Mahal,lodge / hotel,85.45833,28.05711,3229.4,low
+2322395793,Gopte,settlement,85.48152,28.03462,2939.7,low
+2322395801,Hotel Thasi Delek,lodge / hotel,85.49265,28.01358,3163.2,low
+2322395803,Lama Guest House,lodge / hotel,85.48552,27.98046,2763.8,low
+2322395804,Magingoth,settlement,85.48581,27.9761,2818.9,low
+2322395806,Mendo Hotel,lodge / hotel,85.48132,28.03471,2946.9,low
+2322395807,Phedi High Camp,settlement,85.4453,28.06554,3734.0,low
+2322395808,Phedi,settlement,85.45824,28.0573,3243.6,low
+2322395811,Sanugopte,settlement,85.48201,27.95358,2512.9,low
+2322395814,Thadepati,settlement,85.49271,28.0136,3163.2,low
+2322653065,Gul Bhanjyang,settlement,85.47936,27.90233,1674.5,low
+2322653070,Yak Hotel & Guest House,lodge / hotel,85.4848,27.93021,1987.5,low
+2322653071,Kutumsang,settlement,85.48561,27.92915,2001.7,low
+2322653072,Mountain View Lodge & Resort,lodge / hotel,85.48646,27.92763,2019.4,low
+2322653073,Hotel Namaste,lodge / hotel,85.48423,27.93146,2013.8,low
+2322653074,Tashi Delek Hotel,lodge / hotel,85.47625,27.89395,1797.6,low
+2322653075,Thodong Lama Lodge,lodge / hotel,85.47653,27.89364,1810.2,low
+2324993815,Hotel B.B.C.,lodge / hotel,85.4485,27.82527,1714.1,low
+2324993816,Hotel Lama,lodge / hotel,85.45546,27.84277,1344.2,low
+2324993818,Pati Bhanyjang,settlement,85.45772,27.84385,,not near a flood path
+2524771371,Jang,settlement,85.33659,28.31342,619.7,low
+2524771493,Kyephu,settlement,85.32936,28.37389,943.9,low
+2524771494,Chungsa,settlement,85.36147,28.37485,816.5,low
+2524771596,Kyirong,settlement,85.32324,28.39917,995.2,low
+2524771675,Tsongdu,settlement,85.29203,28.41509,1072.1,low
+2524788658,Rabnga,settlement,85.22432,28.45969,1314.5,low
+2524789462,Xag,settlement,85.23778,28.58043,2290.5,low
+2527615181,Cha,settlement,85.37485,28.39784,1405.0,low
+2527671108,Labi,settlement,85.40256,28.32031,645.7,low
+2527671321,Zhuocun,settlement,85.44124,28.39494,373.9,low
+2553998757,Small Star Hotel,lodge / hotel,85.33652,28.16172,24.6,MODERATE
+2553998766,Gatlang guest house,lodge / hotel,85.26718,28.1622,821.9,low
+2554000784,Tatopani,settlement,85.29882,28.22007,1123.0,low
+2554091027,Nagthali,settlement,85.31583,28.2079,1708.8,low
+2554587303,Lingling,settlement,85.3577,28.21085,159.0,low
+2554628225,Moon Light Guest House,lodge / hotel,85.42259,28.15871,73.9,low
+2662582245,Baghdwar,settlement,85.39074,27.81081,,not near a flood path
+2772174370,Bagung view point Hotel & Lodge,lodge / hotel,85.32221,28.16662,753.9,low
+2772174431,Gongang,settlement,85.29772,28.19892,739.4,low
+2772174479,Brimdang,settlement,85.30989,28.20364,1381.1,low
+2820552513,Brabal,settlement,85.33916,28.14357,966.0,low
+2824219134,Ghoda Tabela,settlement,85.46096,28.20062,11.1,MODERATE
+2824233583,Thangshyap,settlement,85.47628,28.20759,77.3,low
+2825685151,Chyamki,settlement,85.4866,28.21181,99.5,low
+2825686085,Gumba,settlement,85.49687,28.21506,165.8,low
+2828873676,Khangjim,settlement,85.35914,28.17681,816.4,low
+2852823421,Small Star Guest House & Grocery,lodge / hotel,85.35898,28.17631,816.4,low
+2852823423,Potala Guest House & Restaurant,lodge / hotel,85.35903,28.17598,817.6,low
+2852823427,Surka Hotel & Restaurant,lodge / hotel,85.36175,28.17132,975.1,low
+2852823434,Namaste Guest House,lodge / hotel,85.39773,28.16218,609.9,low
+2852823439,Hotel Village View,lodge / hotel,85.35901,28.17641,816.4,low
+2852823441,Pangsang View Hotel & Lodge,lodge / hotel,85.39644,28.16305,630.9,low
+2857841832,Domen,settlement,85.36979,28.15077,4.2,HIGH
+2857847363,Gosaikunda English Reading School,school,85.33886,28.16433,10.4,MODERATE
+2857847364,Tranquil Valley Hotel & Lodge,lodge / hotel,85.35657,28.15398,4.7,HIGH
+2857852085,Bhainse,settlement,85.17033,27.96037,19.6,MODERATE
+2862517102,New Tourist Hotel Pvt Ltd,lodge / hotel,84.90595,27.8055,12.2,MODERATE
+2862517103,Ghatbesi,settlement,84.90527,27.8045,30.3,low
+2882763870,Kabang,settlement,85.43781,28.38186,383.5,low
+3155747903,Nepal Scouts Training Camp,lodge / hotel,85.27489,27.81343,1554.3,low
+3198263833,माथिल्लो चौर,settlement,85.30969,27.92516,375.2,low
+3220050033,Chokhangparo  - Chekumpar,settlement,85.04219,28.48959,,not near a flood path
+3220050034,Chumling,settlement,84.96269,28.47398,,not near a flood path
+3220050036,Mu Gumba,settlement,85.10939,28.58616,,not near a flood path
+3231447445,Naubise,settlement,85.76587,27.77844,,not near a flood path
+3233059091,Bokse,settlement,85.7674,27.80731,,not near a flood path
+3360413359,Chaggang,settlement,85.43953,28.36093,358.5,low
+3360413360,Boba,settlement,85.45608,28.3875,307.5,low
+3360413361,Baxuequ’an,settlement,85.4522,28.34454,370.8,low
+3360413362,Jiangda,settlement,85.49936,28.33515,779.9,low
+3360413363,Sêrqung,settlement,85.42913,28.33851,376.9,low
+3360479469,Longmukangba,settlement,85.49877,28.3376,789.1,low
+3360523131,贡布,settlement,85.55442,28.31434,1590.7,low
+3360523637,吉草,settlement,85.54162,28.31967,1510.9,low
+3384285119,Langshisa Kharka,settlement,85.66974,28.21311,151.4,low
+3407187341,Sunchagaun,settlement,85.75584,27.91686,,not near a flood path
+3407187342,Pangarpu,settlement,85.78745,27.9209,,not near a flood path
+3407187343,Lidi,settlement,85.77487,27.9422,,not near a flood path
+3407187351,Deep Gaun,settlement,85.78271,28.03838,,not near a flood path
+3407187353,Dipu Gaun,settlement,85.77264,28.04338,,not near a flood path
+3407187356,Tempathang,settlement,85.7843,28.01972,,not near a flood path
+3407191506,Bhedabari,settlement,85.77585,27.86087,,not near a flood path
+3407191509,Kipche,settlement,85.74447,27.86701,,not near a flood path
+3407191517,Sindurche,settlement,85.72393,27.87375,,not near a flood path
+3407191519,Luingdanda,settlement,85.77355,27.87251,,not near a flood path
+3415524998,Archale,settlement,85.1765,28.01704,263.0,low
+3415524999,Shanti Bazar,settlement,85.18146,28.0172,111.1,low
+3415525225,Simle,settlement,85.1912,28.0292,64.7,low
+3415530606,Haku Besi,settlement,85.27907,28.11648,195.3,low
+3415530630,Sano Bharkhu,settlement,85.31971,28.13744,509.6,low
+3415532806,Chipleti,settlement,85.19955,28.06211,513.2,low
+3415533959,Mailung,settlement,85.207,28.07177,8.2,HIGH
+3415536482,Sano Haku,settlement,85.27015,28.12417,769.3,low
+3415543901,Dalphedi,settlement,85.35316,28.22901,437.7,low
+3415546447,Gre,settlement,85.29557,28.1425,610.9,low
+3415550685,Grang,settlement,85.226,28.05735,1097.8,low
+3415553188,Thade,settlement,85.24409,28.07756,1133.3,low
+3421443519,Kyāṅjiṅ Gompā,settlement,85.56659,28.21239,66.4,low
+3469211699,Water Kingdom,lodge / hotel,84.90512,27.80535,23.9,MODERATE
+3476508984,Yubra,settlement,85.30091,28.00493,877.8,low
+3476538645,Lagang,settlement,85.58014,28.00532,,not near a flood path
+3476591332,Dubachaur,settlement,85.56926,27.84229,,not near a flood path
+3476664322,Khading,settlement,84.99464,28.17945,,not near a flood path
+3476782063,Pangdang,settlement,85.61083,27.99027,,not near a flood path
+3476995248,Dhap,settlement,85.63715,27.91404,,not near a flood path
+3477004979,Chyandanda,settlement,85.76436,27.85855,,not near a flood path
+3477027775,Ramche,settlement,85.78073,27.84255,,not near a flood path
+3477076592,Bolung village,settlement,85.41112,27.97019,1299.0,low
+3477088939,Okhreni,settlement,85.6625,27.8587,,not near a flood path
+3477611283,Larke,settlement,85.65233,27.99365,,not near a flood path
+3477628514,Yanlakot,settlement,85.7964,27.82348,,not near a flood path
+3477631785,Melamchigaon,settlement,85.52351,28.01828,,not near a flood path
+3477638508,Gang Kharka,settlement,85.6003,28.00062,,not near a flood path
+3477638749,Nakote,settlement,85.53566,28.00858,,not near a flood path
+3478149112,"Charange Phedi, Katunje-9",settlement,84.90989,27.99255,,not near a flood path
+3478161247,Bhanjyangthok,settlement,85.06023,27.891,577.4,low
+3478161252,Tarkeshwar,settlement,85.06538,27.8955,642.8,low
+3478521337,,settlement,85.08091,27.85424,9.3,HIGH
+3478521339,,settlement,85.08496,27.85793,14.9,MODERATE
+3478659304,Sermathang,settlement,85.59546,27.94415,,not near a flood path
+3479511739,Kakani Brighter School,school,85.24573,27.81751,1351.4,low
+3479656920,Tajimarang,settlement,84.99466,28.10851,,not near a flood path
+3480014117,Tānju,settlement,84.97401,28.47586,,not near a flood path
+3480017509,Chhokāng,settlement,85.06641,28.49803,,not near a flood path
+3480033793,Dharot,settlement,84.90379,28.16508,,not near a flood path
+3480237062,Kachet,settlement,85.00208,28.14037,,not near a flood path
+3480248471,Tingchet,settlement,85.02392,28.11227,,not near a flood path
+3480357192,Simpani,settlement,85.76115,27.76394,,not near a flood path
+3480468975,Timbu,settlement,85.54789,27.95366,,not near a flood path
+3480468976,Dongdhing,settlement,85.53838,27.94391,,not near a flood path
+3480518000,Chhimi,settlement,85.58584,27.95269,,not near a flood path
+3480579571,Gyalthum,settlement,85.54118,27.8817,,not near a flood path
+3481334632,Golche,settlement,85.79463,27.89264,,not near a flood path
+3481334647,Khanigau,settlement,85.79496,27.89777,,not near a flood path
+3482731992,Jhulke Danda,settlement,85.76556,27.92736,,not near a flood path
+3488007976,Doglāng,settlement,85.30818,28.03588,1542.8,low
+3488022931,Kharka,settlement,85.16001,27.83593,488.5,low
+3488023633,Kālimāte,settlement,85.22451,27.7884,900.2,low
+3488620377,Kaulebhanjyang,settlement,84.99497,27.91312,1083.6,low
+3489466397,Kagati Gaun,settlement,85.26089,27.78695,1047.8,low
+3490389451,Bursi,settlement,85.07841,28.51137,,not near a flood path
+3490389466,Lar,settlement,85.08731,28.51686,,not near a flood path
+3490389606,Phurbe,settlement,85.0899,28.52383,,not near a flood path
+3490389619,Pangdun,settlement,85.09547,28.52965,,not near a flood path
+3493678199,Kharsa,settlement,85.09121,28.17696,,not near a flood path
+3493678200,Kupchet,settlement,85.00764,28.18791,,not near a flood path
+3493678203,Chalish Gaon,settlement,85.08326,28.18515,,not near a flood path
+3494541109,Dalgaun,settlement,85.34215,28.25576,727.7,low
+3494541110,Duibe,settlement,85.27054,28.27382,2517.5,low
+3494541111,Gairikharka,settlement,85.28374,28.27702,2262.5,low
+3494541112,Garthali,settlement,85.2789,28.26019,1929.4,low
+3494541115,Malabhanjyang,settlement,85.32727,28.27524,1281.4,low
+3494541116,Malwa,settlement,85.2443,28.30314,2273.3,low
+3494541118,Panchokharka,settlement,85.28399,28.26842,2593.5,low
+3494541121,Tangjung Kharka,settlement,85.21899,28.30031,2588.8,low
+3494546903,Irkhu,settlement,85.72663,27.76336,,not near a flood path
+3494909937,Dangsing,settlement,84.90582,28.0688,,not near a flood path
+3495645010,Jarsadada,settlement,85.243,28.16286,1321.7,low
+3495699360,Chyamdole,settlement,85.29632,28.17536,486.9,low
+3495750390,Tetanchet,settlement,85.28144,28.21507,795.8,low
+3495754793,Bhrajam,settlement,85.31696,28.18774,639.8,low
+3495857671,Thulo Syābru,settlement,85.36069,28.14304,562.2,low
+3495884419,Tenchet,settlement,85.01599,28.1327,,not near a flood path
+3495884422,Kichet,settlement,84.98183,28.11976,,not near a flood path
+3495884423,Syupchet,settlement,85.03295,28.13998,,not near a flood path
+3496013335,Linjo,settlement,85.12529,28.21254,,not near a flood path
+3496013336,Puru,settlement,85.11638,28.19813,,not near a flood path
+3496013338,Awan,settlement,85.13357,28.22011,,not near a flood path
+3496013343,Phyang Gaon,settlement,85.11179,28.18727,,not near a flood path
+3496148173,Dharampur,settlement,85.34711,27.75495,,not near a flood path
+3496148176,Jhor Mahankal,settlement,85.33032,27.79506,,not near a flood path
+3496148178,Thāpāgāon,settlement,85.30453,27.85544,323.0,low
+3497651879,Phalāmsāngu,settlement,85.7662,27.80086,,not near a flood path
+3499801960,Bidur,settlement,85.14645,27.89526,90.5,low
+3499930540,Helmu,settlement,85.48244,27.94079,,not near a flood path
+3499940892,Tārke Ghyāng,settlement,85.55376,27.99897,,not near a flood path
+3504477174,Gogne,settlement,85.22226,28.08887,431.9,low
+3504477175,Jharkaleri,settlement,85.17144,28.02808,678.3,low
+3524783701,Rudreswar Chowk,settlement,85.35877,27.77153,,not near a flood path
+3570636096,Nagi Dada,settlement,85.62892,27.86446,,not near a flood path
+3570636167,Kotgau Thatidada,settlement,85.6241,27.87732,,not near a flood path
+3570690795,Kunigau,settlement,85.7678,27.841,,not near a flood path
+3570690796,Pyakta,settlement,85.74816,27.85583,,not near a flood path
+3570690804,Chanaute,settlement,85.76029,27.87123,,not near a flood path
+3571699497,Dhadkharka,settlement,84.91111,28.07794,,not near a flood path
+3616594293,Adhikari Tol,settlement,84.90925,28.06962,,not near a flood path
+3616594294,Bagali Tole,settlement,84.90932,28.07985,,not near a flood path
+3616594296,Budhathoki Tol,settlement,84.90597,28.06974,,not near a flood path
+3616594297,Kuwapani,settlement,84.91808,28.07433,,not near a flood path
+3616594298,Sandan,settlement,84.92305,28.07166,,not near a flood path
+3616594300,Thula Gau,settlement,84.90698,28.08193,,not near a flood path
+3616597852,Basnet Tol,settlement,84.91392,28.04693,,not near a flood path
+3616597853,Bhir Kuna,settlement,84.90534,28.05986,,not near a flood path
+3616597854,Deurali,settlement,84.90621,28.07203,,not near a flood path
+3616597855,Kattike,settlement,84.91243,28.04908,,not near a flood path
+3616597856,Maha Bhir,settlement,84.90504,28.03899,,not near a flood path
+3616597859,Sarki Tol,settlement,84.91528,28.06575,,not near a flood path
+3616597861,Tallo Kalleri,settlement,84.90436,28.04793,,not near a flood path
+3616597862,Thade Tol,settlement,84.905,28.06481,,not near a flood path
+3616597863,Tinkhande,settlement,84.91974,28.06472,,not near a flood path
+3661350883,Ladap,settlement,84.95024,28.08967,,not near a flood path
+3691014735,Paldor Basecamp,lodge / hotel,85.19391,28.23298,3567.6,low
+3691014736,Paldor High Camp,lodge / hotel,85.19561,28.24456,3835.5,low
+3691036082,Gobre gaun,settlement,85.06903,28.17926,,not near a flood path
+3691036083,Awoi Gaun,settlement,85.06924,28.17067,,not near a flood path
+3691036084,Isim Gaon,settlement,85.06131,28.16929,,not near a flood path
+3691036085,Khyadar,settlement,85.06267,28.16672,,not near a flood path
+3691065947,Hindung,settlement,85.08038,28.21565,,not near a flood path
+3691065952,Satdobato,settlement,85.16381,28.00365,693.2,low
+3691071165,Nyuchet Gaon,settlement,85.134,28.00394,845.0,low
+3691071166,Rupchet Kharka,settlement,85.10892,28.04252,1350.7,low
+3694857689,Babil Kharka,settlement,85.13765,28.23891,,not near a flood path
+3726315646,Pachagare,settlement,84.90346,27.9357,,not near a flood path
+3726315834,Syauli Dada,settlement,84.90698,27.94627,,not near a flood path
+3726315835,Jumre Dada,settlement,84.91418,27.96211,,not near a flood path
+3726315836,Kerung Gau,settlement,84.91536,27.96685,,not near a flood path
+3728573211,Ijara,settlement,84.90886,27.90763,,not near a flood path
+3728573212,Paandhare,settlement,84.92361,27.91441,,not near a flood path
+3728573213,Shoraghara,settlement,84.93259,27.91781,,not near a flood path
+3728573273,Rijal Gau,settlement,84.91567,27.91156,,not near a flood path
+3743635332,Paatle,settlement,84.99775,27.92417,,not near a flood path
+3743635333,gahate,settlement,84.98906,27.93163,,not near a flood path
+3743636790,Bhandari Gau,settlement,84.92315,27.91027,,not near a flood path
+3743636791,Dodheli,settlement,84.93116,27.91113,,not near a flood path
+3853808644,Chatredeurali,settlement,85.2401,27.78794,901.7,low
+3864229121,Kokhim,settlement,85.01866,28.11779,,not near a flood path
+3864255170,Chyamthali,settlement,85.03197,28.12425,,not near a flood path
+3864255171,Lakcho,settlement,85.03435,28.11993,,not near a flood path
+3864255172,Chhapchet,settlement,85.03915,28.12485,,not near a flood path
+3864255173,Yamchet,settlement,85.03772,28.12293,,not near a flood path
+3864255174,Paticho,settlement,85.02317,28.1084,,not near a flood path
+3864255175,Kalamrang,settlement,85.01298,28.11466,,not near a flood path
+3864255176,Karang,settlement,85.00171,28.12899,,not near a flood path
+3864255179,Tawal,settlement,84.96815,28.08636,,not near a flood path
+3864255180,Dhuseni,settlement,84.96146,28.08664,,not near a flood path
+3864255181,Sokthali,settlement,84.98021,28.08246,,not near a flood path
+3864255182,Barre,settlement,84.97919,28.0755,,not near a flood path
+3864255183,Purung,settlement,84.98739,28.08602,,not near a flood path
+3864258446,Konglang,settlement,84.96979,28.09643,,not near a flood path
+3864258447,Chogegaon,settlement,85.00004,28.09351,,not near a flood path
+3864258448,Chamtang,settlement,84.9993,28.10177,,not near a flood path
+4006035228,Naixar,settlement,85.35135,28.41155,1529.3,low
+4079614654,Gairigau,settlement,84.92228,27.97273,,not near a flood path
+4079614931,Charunge,settlement,84.9258,27.98015,,not near a flood path
+4156044161,Devighat,settlement,85.11006,27.86003,17.8,MODERATE
+4158622993,Jyar Gang Hight,lodge / hotel,85.09631,28.00097,1059.5,low
+4158627691,Bungtang,settlement,85.10103,27.99156,913.0,low
+4219764889,Thana_Bhanjyang,lodge / hotel,85.32162,27.82956,1032.8,low
+4219764890,Gurung Gaun,lodge / hotel,85.3151,27.82032,1217.9,low
+4220907390,Gramin Devi Secondary School,school,85.32881,27.84696,574.2,low
+4226430340,Chiput,settlement,85.08783,28.01916,976.9,low
+4226430341,Ghale Gau,settlement,85.08683,28.02846,1169.3,low
+4226430342,Gumsa,settlement,85.0842,28.01957,1120.2,low
+4226430344,Karki Gaun,settlement,85.17269,28.00017,559.4,low
+4226430347,Thulo gaun,settlement,85.08806,28.02957,1171.7,low
+4226635790,Chipling Mountain View,lodge / hotel,85.45594,27.8685,1750.2,low
+4226677990,Thotung Top,lodge / hotel,85.47592,27.88835,1863.7,low
+4301134727,Dumre,settlement,85.30908,27.86064,260.0,low
+4342984793,Hotel Langtang View,lodge / hotel,85.29614,28.11251,726.8,low
+4367679495,Panchakanaya star English Sec. boarding school,school,85.1406,27.92225,78.4,low
+4367704293,Nuwakot Adarsa Multiple Campus,school,85.14589,27.89876,84.1,low
+4367705591,Panchakanaya Community Hospital,health facility,85.14578,27.90151,84.8,low
+4382972291,Universal English Boarding School,school,85.29406,27.91798,184.9,low
+4404239778,Foothills hit #1,lodge / hotel,85.1033,27.99491,1009.2,low
+4407834159,Kalika Community Hospital,health facility,85.20346,27.99389,893.3,low
+4425180091,Yala peak hotel,lodge / hotel,85.56597,28.21276,61.6,low
+4457870639,White Soil Pocket Area,settlement,84.96188,27.83144,457.2,low
+4494177491,Hotel View Point,lodge / hotel,85.49598,28.21468,155.5,low
+4514776892,Eco Guest house and Bakery,lodge / hotel,85.29799,28.2202,1114.0,low
+4514803389,school,school,85.29642,28.21962,1086.1,low
+4514805089,Christian Guest House,lodge / hotel,85.29805,28.22022,1114.0,low
+4523205706,Hattigauda Chowk,settlement,85.34947,27.75693,,not near a flood path
+4537223241,Binjel,settlement,85.79673,27.76074,,not near a flood path
+4542359289,khaja ghar sukuti,lodge / hotel,84.96861,27.80782,0.0,HIGH
+4555507089,All Pick View Guest House,lodge / hotel,85.31534,28.20697,1718.0,low
+4555509690,New Potala Guest House,lodge / hotel,85.33855,28.21111,768.0,low
+4555510889,Sun Shine Guest House,lodge / hotel,85.3374,28.21117,809.6,low
+4557967089,Prem Love,lodge / hotel,85.13899,27.88197,65.3,low
+4557967189,Battar New Vision Church,lodge / hotel,85.13954,27.88267,65.8,low
+4563086889,Dibyaratna boarding school,school,85.14519,27.91789,60.8,low
+4563124589,Hotel Trisuli pvt. Ltd.,lodge / hotel,85.1439,27.91607,63.7,low
+4563150990,Mothers Love Hostel (Aamako Maya Chhatrabas) Constructed Site,lodge / hotel,85.14457,27.91766,59.5,low
+4564150555,Nature Viewpoint Homestay,lodge / hotel,85.35526,28.16873,781.8,low
+4598318089,HOTEL BHIRKUTI,lodge / hotel,85.14059,27.90912,59.1,low
+4602971704,"Archama Guest House , Mane",lodge / hotel,85.08604,27.97629,961.1,low
+4602971706,Okhreni Hotel,lodge / hotel,85.08601,27.97631,961.1,low
+4607640096,Mudkhu,settlement,85.27052,27.75877,,not near a flood path
+4646308693,Hotel water tower,lodge / hotel,85.13971,27.89961,43.2,low
+4691695291,shivapuri village,lodge / hotel,85.33528,27.81818,1421.6,low
+4693387798,Hotel Satanchuli,lodge / hotel,85.14592,27.90313,85.3,low
+4695552289,Tashi Delek Home Stay,lodge / hotel,85.36649,28.20035,646.2,low
+4696520593,Pema Homestay,lodge / hotel,85.36658,28.19783,652.7,low
+4706138525,Shree Neelkanta Higher Sec School,school,85.18407,27.97857,97.9,low
+4714732024,Ambuchet,settlement,85.0817,28.01752,1097.7,low
+4714732025,Bagale,settlement,85.0868,28.02834,1169.3,low
+4714732026,Bisang,settlement,85.08982,28.02927,1075.4,low
+4714732028,Boldogang,settlement,85.09375,28.0325,1049.5,low
+4714732029,Bugyung,settlement,85.09206,28.03595,1178.9,low
+4714732030,Chhekgu,settlement,85.08469,28.02015,1134.4,low
+4714732031,Chokhor,settlement,85.08817,28.02866,1147.3,low
+4714732032,Dimdungkhor,settlement,85.08829,28.02953,1171.7,low
+4714732033,Gambetol,settlement,85.08638,28.02916,1191.9,low
+4714732034,Gumbocho,settlement,85.08759,28.0293,1181.3,low
+4714732036,Gyap,settlement,85.08378,28.01975,1144.0,low
+4714732037,Hop,settlement,85.09024,28.01897,897.7,low
+4714732038,Jesni,settlement,85.08684,28.02765,1150.9,low
+4714732039,Jongsa,settlement,85.09344,28.03724,1180.7,low
+4714732040,Jyarkuseppa,settlement,85.10004,28.03785,1057.5,low
+4714732041,Kalangdong,settlement,85.0839,28.01404,908.3,low
+4714732042,Karshepa,settlement,85.09307,28.03876,1232.8,low
+4714732043,Kashyong,settlement,85.09071,28.03891,1329.7,low
+4714732044,Khatre,settlement,85.09556,28.04106,1312.1,low
+4714732046,Kolgang,settlement,85.0832,28.01843,1086.0,low
+4714732048,Marmuwa,settlement,85.09798,28.04276,1253.1,low
+4714732049,Pangling,settlement,85.09728,28.04023,1217.1,low
+4714732050,Pocho,settlement,85.08336,28.0196,1133.5,low
+4714732051,Uble,settlement,85.08413,28.01928,1112.9,low
+4714732052,Uttar,lodge / hotel,85.09315,28.03147,1028.1,low
+4714732053,Watibletol,settlement,85.08597,28.02819,1182.1,low
+4714732054,Yarsa,settlement,85.0875,28.03022,1213.1,low
+4714732056,khosa,settlement,85.0992,28.0442,1257.6,low
+4714732057,Guthen,settlement,85.08657,28.0288,1178.8,low
+4727563924,Bhairamkot,settlement,85.14172,27.95469,575.1,low
+4727563926,Bhyagute,settlement,85.14379,27.95169,460.9,low
+4727563927,Gagate,settlement,85.14645,27.95459,464.4,low
+4727563929,Gairathok,settlement,85.13097,27.95803,685.4,low
+4727563930,Jafati,settlement,85.14953,27.95604,347.8,low
+4732095722,Hotel Yangra,lodge / hotel,85.14601,27.91988,19.8,MODERATE
+4733336167,Mahadev Besi,settlement,85.0673,27.7514,,not near a flood path
+4754676526,Village view guest house,lodge / hotel,85.33689,28.1627,12.8,MODERATE
+4757473081,Neprangchet,settlement,85.01235,28.10239,,not near a flood path
+4757474469,"Percho, Jharlang",settlement,85.0287,28.13255,,not near a flood path
+4757475705,Meyam,settlement,85.01263,28.11121,,not near a flood path
+4757942923,The rising,lodge / hotel,85.33649,28.16105,24.3,MODERATE
+4769290221,Chhahari hotel and restaurant,lodge / hotel,85.27349,27.78266,1094.8,low
+4777935623,Buddha guest house,lodge / hotel,85.33644,28.1616,30.6,low
+4794910723,Hotel River Side,lodge / hotel,85.28096,27.86737,163.7,low
+4825209421,Holyland Guest House,lodge / hotel,85.56752,28.21241,75.3,low
+4833882821,Bhagwati Memorial Hospital,health facility,85.14578,27.90264,85.5,low
+4836644365,Lamagaun,settlement,85.07427,28.50629,,not near a flood path
+4840904321,Hotel Lhaso and Lodge,lodge / hotel,85.06544,27.89567,652.2,low
+4843051599,Lokpha,settlement,84.91851,28.44213,,not near a flood path
+4843545294,Chule,settlement,85.10836,28.54063,,not near a flood path
+4843545295,Nile,settlement,85.10553,28.54369,,not near a flood path
+4845077901,Keraunja,settlement,84.90347,28.3098,,not near a flood path
+4845077907,Nyak Phedi,settlement,84.90016,28.44158,,not near a flood path
+4845077908,Dramba,settlement,85.00266,28.47204,,not near a flood path
+4858983821,Highway Heaven & Guest House,lodge / hotel,85.04528,27.75521,151.8,low
+4876815622,Shree Bachchhala Ni.Ma.Vi.,school,85.2629,27.87661,134.5,low
+4880408722,Mama Vanja Hotel & Lodge,lodge / hotel,85.31248,28.10136,711.5,low
+4880408723,New Village Hotel and Lodge,lodge / hotel,85.32861,28.09894,1048.6,low
+4880408724,Dhimsa Homestay,lodge / hotel,85.33186,28.10785,1768.9,low
+4880408725,Lali Gurans View Hotel & Lodge,lodge / hotel,85.33257,28.10894,1800.0,low
+4903247521,Paradise,lodge / hotel,85.36213,28.14476,518.2,low
+4903247621,SHERPA COTTAGE,lodge / hotel,85.35812,28.12703,1059.7,low
+4903609097,Chumchet,settlement,84.91212,28.43939,,not near a flood path
+4922001796,Jharlang,settlement,85.024,28.11052,,not near a flood path
+4929745723,घ्याम्पेश्वरी विध्यालय,school,85.32323,27.85617,387.6,low
+4930536947,Rubi Valley,settlement,85.07083,28.17031,,not near a flood path
+4934943520,Shree Kunnesori Pra V,school,84.9024,27.81435,93.5,low
+4934946863,Shree Jalpa Ni Ma V,school,84.90631,27.8209,398.2,low
+4934947447,Shree Kalika Pra V,school,84.92309,27.81358,275.8,low
+4934948164,Shree Bhumeshwor Pra V,school,84.92306,27.82597,207.4,low
+4934948633,Shri Satyawati Uchha Ma V,school,84.93778,27.81074,78.8,low
+4935098989,Shree Mahendrodaya Ni Ma V,school,85.23718,27.76535,946.7,low
+4935115217,Shree Jiwanpur Kulchandra Ni Ma V,school,85.15775,27.75886,742.0,low
+4935120591,Shri kewalpur Harihar Bhoj Kumari Ma V,school,85.10305,27.76147,829.7,low
+4935153484,Shri Mahankaleswari Ma V,school,85.19965,27.76019,846.4,low
+4935157987,Shree Nawa Prativa Pra V,school,85.17006,27.76003,773.0,low
+4935180491,Shree Khaireni Ni Ma V,school,85.13593,27.75591,614.8,low
+4935188059,Shree Goganpani Ma V,school,85.05158,27.78517,693.1,low
+4935193787,Goganpani,settlement,85.08513,27.76724,796.4,low
+4935193788,Shri Goganpani Ni Ma V,school,85.08299,27.76843,786.0,low
+4935194015,Shree Asare Pra V,school,85.07788,27.78141,665.1,low
+4935194337,Shri Janajagriti Pra V,school,85.05205,27.75505,212.0,low
+4935203352,Shree Jwaladevi Pra V,school,85.01873,27.80183,361.0,low
+4935205380,Shri Baghbachhala Pra V,school,85.05749,27.76793,585.4,low
+4935223349,Khalte,settlement,84.95404,27.87954,691.4,low
+4936553806,Dhuwakot,settlement,84.98875,27.93088,,not near a flood path
+4936586940,Shree Dhuseni Pra Vi,school,84.98803,27.89404,662.3,low
+4936590769,Shree kanya Devi Pra Vi,school,84.96985,27.89333,774.2,low
+4936598829,Shree Raghu Ni Ma V,school,84.94113,27.85828,772.1,low
+4936599794,Shree Chakra Devi Pra Vi,school,84.97657,27.86411,392.8,low
+4936600786,Shree Jana Kalika Pra Vi,school,84.9829,27.86311,289.0,low
+4936603065,Shree Pateni Ni Ma Vi,school,84.95417,27.88195,808.3,low
+4936630463,Shree Shiwalaya Pra V,school,84.92477,27.82935,246.2,low
+4936630592,Shree Dhading Ni Ma V,school,84.92009,27.83975,613.6,low
+4936632610,Shree Saraswati Ma V,school,84.99765,27.82071,532.5,low
+4936634947,Shri Belinitar Pra Vi,school,84.94426,27.81477,35.9,low
+4936638275,Shree Bhakta Bachala Pra Vi,school,84.94692,27.82915,434.9,low
+4938138478,Shree Jal Kanya Pra Vi,school,84.93764,27.85264,660.4,low
+4938145458,Shree Chakradevi Pra Vi,school,84.9491,27.85622,690.4,low
+4938145459,Shree kalika Ni Ma Vi,school,84.95637,27.8652,700.4,low
+4938146591,Shree Manakamana Pra Vi,school,84.9701,27.86744,562.8,low
+4938159044,Shree Annapurna Pra Vi,school,84.99738,27.85279,233.8,low
+4938162573,Shree Arunodaya Pra Vi,school,84.96377,27.84897,256.2,low
+4938169810,Shree Bageshwori Pra Vi,school,84.97205,27.87489,452.2,low
+4938197962,Shree Bhairabi Pra Vi,school,85.00514,27.82875,313.7,low
+4938202898,Shri Latidevi Ni Ma Vi,school,85.01327,27.7519,667.2,low
+4938204621,Shri Setidevi Pra Vi,school,85.02532,27.76181,473.3,low
+4938205205,Shri Panchakanya Ni Ma Vi,school,85.03413,27.76388,341.3,low
+4938220377,Shree Tinkanya Pra Vi,school,84.95853,27.82727,376.0,low
+4938222071,Shree kalleri Ma Vi,school,84.95197,27.83793,858.8,low
+4938226551,Shree Simaldanda Balbikash Kendra,school,84.93467,27.8177,319.5,low
+4938226817,Shree Jalpa Devi Pra Vi,school,84.99497,27.83099,552.1,low
+4938230442,Shri Bandevi Pra Vi,school,85.03298,27.77438,88.2,low
+4939986050,Shree Panchakanya Ni Ma Vi,school,84.92445,27.77168,407.6,low
+4940049202,Shree Bhairabi Pra V,school,84.93623,27.78304,184.7,low
+4940051809,Shri Jalakanya Ni Ma V,school,84.97715,27.76171,726.9,low
+4940062192,Shri Bandre Pra V,school,85.01113,27.76365,291.6,low
+4940064231,Shree Balkumari Ni Ma V,school,85.00595,27.78696,214.7,low
+4940118891,Shree Bageswori Pra Vi,school,84.95542,27.78669,551.9,low
+4940154688,Shree Amaleshwor Pra V,school,84.9721,27.78993,363.5,low
+4940180031,Shree Bhanu Bhakta Ma Vi,school,84.91878,27.78801,330.5,low
+4940185637,Shri Indrayani Ni Ma Vi,school,84.9439,27.805,149.2,low
+4940188938,Shri Sarashwati Pra Vi,school,84.90226,27.79888,144.0,low
+4941660864,Shree Bagh Sundar Pra Vi,school,84.90689,27.78765,390.3,low
+4941682306,Shri Kiranchok Katunje Ma V,school,84.92563,27.76037,496.4,low
+4941868578,Shree Mahadev Pra V,school,84.9086,27.78018,517.9,low
+4941874544,Shri kiranchok karkidanda Uchha Ma Vi,school,84.95618,27.76211,553.9,low
+4946586906,Somdang Valley Lodge,lodge / hotel,85.1997,28.19045,2346.9,low
+4951154325,Hotel Peaceful,lodge / hotel,85.33649,28.16162,30.6,low
+4967575269,Shree Grey Ni Ma Vi,school,85.29509,28.1435,590.2,low
+4967597789,Shree Ghormu Pra Vi,school,85.25301,28.0132,1115.8,low
+4967602473,Shree Arukharka Pra Vi,school,85.26515,28.0217,1007.3,low
+4967622162,Shree Narayan Ma Vi,school,85.2777,28.02643,1060.2,low
+4967631188,Shree Thangdor Pra.Vi.,school,85.29663,28.03064,1332.6,low
+4967635719,Shree Surya Pra Vi,school,85.30822,28.036,1542.8,low
+4967643762,Shree Simbandi Pra Vi,school,85.31684,28.04105,1517.1,low
+4967649846,Shree Larachyang Pra Vi,school,85.2859,28.01712,1325.5,low
+4967702006,Shree Bhumedebi Pra Vi,school,85.29935,28.00487,869.2,low
+4967705816,Shree Gyanodaya Pra Vi,school,85.28432,28.00549,726.0,low
+4967715146,Shree Gautam Buddha Ma Vi,school,85.27129,28.00577,644.7,low
+4967717107,Shree Namuna Pra Vi,school,85.27782,27.99105,981.9,low
+4967717936,Shree Dupcheswari Ni Ma Vi,school,85.27062,27.99583,769.4,low
+4967722513,Shree Gaurishankar Pra Vi,school,85.27763,27.97866,995.4,low
+4967728668,Shree Bhumeswari Pra Vi,school,85.27634,27.97543,890.8,low
+4967741600,Shree Nirkubhume Uchha Ma Vi,school,85.27167,27.97468,828.1,low
+4967745076,Shree Saraswoti Ni Ma Vi,school,85.29806,28.18841,286.8,low
+4967753526,Gonggang Pra Vi,school,85.2972,28.19915,727.5,low
+4967756874,Shree Tatopani Pra Vi,school,85.2938,28.21798,1003.6,low
+4967769238,Shree Pajung Pra Vi,school,85.32752,28.18486,397.4,low
+4967793925,Shree Saraswoti Ni.Ma.V,school,85.24453,28.07714,1156.9,low
+4967796007,Shree Gaun Pharka Rastria Pra.V,school,85.26614,28.08403,920.9,low
+4967801446,Shree Bhimali Pra.V,school,85.27846,28.10011,557.6,low
+4967811121,Shree Gyan Jyoti Pra. V,school,85.32217,28.09242,992.5,low
+4967821159,Shree Haku Besi Ni.Ma.V,school,85.27947,28.11461,110.6,low
+4967829177,Shree Haku Ma.V,school,85.26357,28.11513,824.5,low
+4967842659,Shree Gosaikunda Pra.Vi,school,85.26905,28.12315,731.4,low
+4967924593,Shree Pabarti kunda Pra.V,school,85.28188,28.12951,984.7,low
+4967930629,Shree Sila Devi Pra.Vi,school,85.20972,28.00073,991.1,low
+4967937739,Dhaibung,settlement,85.21124,28.00215,1017.6,low
+4967973279,Shree Bhubaneshwari Pra.V,school,85.19996,28.00896,597.6,low
+4967980711,Shree Barahi Pra.V,school,85.18837,27.98801,285.4,low
+4967982080,Shree komin Pra.V,school,85.33217,28.16167,242.1,low
+4968022376,Shree Arunodaya Primary School,school,85.3519,28.22861,505.4,low
+4968032717,Shree Nepal Rastriya Pra Vi,school,85.34492,28.1969,304.0,low
+4968049792,Shree Grang Pra Vi,school,85.22577,28.05713,1087.9,low
+4968107787,Shree Temrang Pra Vi,school,85.22076,28.03119,1332.0,low
+4968111253,Shree Palep pra vi,school,85.21903,28.04766,922.6,low
+4968132206,Shree Prangse Pra Vi,school,85.21787,28.00872,1305.3,low
+4968135798,Shree Lokil Pra Vi,school,85.23495,28.01301,1717.2,low
+4968156490,Shree Betang Pra Vi,school,85.23874,28.00543,1296.1,low
+4968177547,Shree kavre Pra Vi,school,85.20845,28.01094,990.9,low
+4968196786,Shree Sundhara Uchha Ma Vi,school,85.20969,27.98498,511.3,low
+4968217334,Shree kakara Devi Pra Vi,school,85.21188,27.98005,340.8,low
+4968224515,Shree Suryodaya Pra. Vi.,school,85.22291,27.97944,340.3,low
+4969555362,Shree Saraswoti Ni Ma V,school,85.17957,28.02768,403.9,low
+4969563549,Shree Danda Gaun Ucha Ma. V,school,85.18519,28.03789,567.2,low
+4969565986,Shree Dipendra Pra Vi,school,85.18946,28.0474,679.7,low
+4969568423,Shree Panchelinge Ni.Ma.V,school,85.1957,28.06151,733.0,low
+4969571096,Shree Ganesh Pra Vi,school,85.19913,28.07128,622.5,low
+4969573194,Shree Bhume Devi Pra Vi,school,85.17498,28.08602,883.0,low
+4969577858,Shree karumaryang Ni Ma Vi,school,85.19112,28.08708,879.7,low
+4969579345,Shree Chipleti Pra Vi,school,85.20818,28.05639,0.0,HIGH
+4969584086,Shree Tiru Pra Vi,school,85.20956,28.09072,1135.2,low
+4969588205,Shree kalika Pra Vi,school,85.222,28.08774,446.3,low
+4969595164,Shree Simle Pra Vi,school,85.19079,28.02976,111.5,low
+4969600749,Shree Janakalyan Pra Vi,school,85.25934,27.98373,502.8,low
+4969611375,Shree Sivalaya Ni Ma.V,school,85.19131,27.98355,299.1,low
+4969618818,Shree Nilkantha Namuna U.Ma.V,school,85.22411,27.99358,870.5,low
+4969619829,Shree Manakamana Pra.V,school,85.19827,27.9911,709.6,low
+4969629202,Shree Amarjyoti Pra.V,school,85.19482,27.9882,509.4,low
+4969629203,Shree Bhimsensthan Pra.V,school,85.19314,27.98504,374.9,low
+4969648494,Shree Semjong Pra V,school,85.26053,28.00602,832.3,low
+4969653840,Shree Deurali pra V Sisneri,school,85.24857,27.98891,801.6,low
+4969654351,Shree Jwalamukhi Ni. Ma. Vi. (ज्वालामुखी नी.मा.वी.),school,85.24129,27.98554,611.1,low
+4969656543,Shree Suryodaya Pra V,school,85.23827,27.97847,368.3,low
+4969657553,Shree Bageswori Ma Vi,school,85.25427,27.983,612.9,low
+4969662031,Shree Dupcheswori Ni Ma Vi,school,85.2386,27.99714,875.5,low
+4969663143,Shree Deurali Gaunda Pra Vi,school,85.22309,27.98742,716.3,low
+4974474629,Shri Thulothakani Secondary School,school,85.45738,27.84416,1277.1,low
+4974901094,Gunsakot,settlement,85.669,27.92192,,not near a flood path
+4996144082,Baluwapati Deupur,settlement,85.55059,27.75311,,not near a flood path
+5002810387,Bupchet,settlement,84.90615,28.31973,,not near a flood path
+5010622731,Nari Chetana Bal Bikash Kendra,school,85.14249,27.91421,66.5,low
+5010629111,Shri Ganga Devi Pra.Vi.,school,85.31158,27.97299,1147.7,low
+5010683178,Kalpesori Pra Vi,school,85.34943,27.97295,1046.0,low
+5010773791,Tutung Pra Vi,school,85.31391,27.95042,788.0,low
+5010781244,Raluka Ma Vi,school,85.33491,27.94014,749.7,low
+5010781245,Dhurba Jyoti Pra Vi,school,85.32098,27.94078,771.2,low
+5010836518,Shree Janahit Pra V,school,85.24728,27.95574,778.7,low
+5010841421,Shree Bhairavi Uchha Madhyamik Vidhyalaya,school,85.16791,27.91685,487.2,low
+5010841422,Chaturmala Pra V,school,85.20919,27.94247,584.7,low
+5010850848,Sri Mangala Devi Ni Ma Vi,school,85.23098,27.96831,442.9,low
+5010919685,Shree Salakhu Pra Vi,school,85.10483,28.0045,641.2,low
+5010924900,Shri Siddhartha Jana Kalyan Pra Vi,school,85.09577,27.98251,767.9,low
+5010944364,Shri Panchalinge Ma Vi,school,85.14176,28.00218,710.0,low
+5010958949,Sri Chandeswori Pra Vi,school,85.19362,27.93352,512.9,low
+5010981070,Shr Prithibi Ma Vi,school,85.14157,27.91398,65.7,low
+5013236641,Shree Kankeswori Pra V,school,85.35627,27.9165,604.8,low
+5013334127,Kalika Ma V,school,85.2326,27.93444,565.5,low
+5013334128,Shree Jagriti Jwaladevi Pra V,school,85.21874,27.93648,562.0,low
+5013677307,Aapchaur Pra V,school,85.26704,27.88199,146.4,low
+5019436691,Shree Narshingha Pra V,school,85.37159,27.91053,858.2,low
+5019443410,Shree Bolung katunje aa vi,school,85.40923,27.97076,1218.2,low
+5019497056,Shri Mahendrodaya Janasewa Pra V,school,85.24823,27.90675,134.1,low
+5019506378,Amarjyoti Technical Secondary School,school,85.30618,27.92103,339.3,low
+5019520204,Shri Mangala Devi Pra Vii,school,85.40753,27.97391,1141.7,low
+5019525454,Shree Mahakali Pra Vi,school,85.26154,27.96661,543.0,low
+5019534984,Shree Tribhuwan Ma Vi,school,85.1783,28.01816,209.5,low
+5019534985,Shree Aaldanda Pra Vi,school,85.27853,27.94267,644.9,low
+5045818995,Shree Gyanjyoti Ucha Ma Vi,school,85.1658,28.00277,672.9,low
+5045819002,Shree Karki Manakamana Nima Vi,school,85.1742,27.98826,258.5,low
+5045884755,Shri Kaule Devi Pra V,school,85.24915,27.81361,1416.4,low
+5045901153,Shree Mahakali Ni Ma v,school,85.23546,27.79991,1353.0,low
+5045903914,Shree Santi Devi Pra V,school,85.21691,27.79138,1109.6,low
+5045913906,Shree Surya Primary School,school,85.26526,27.80495,1270.9,low
+5045949500,Shri Jyoti Ni Ma Vi,school,85.12883,28.00526,838.9,low
+5046023282,Shri Okharpouwa Ma V,school,85.26535,27.79004,1206.7,low
+5046028672,Shree Mukundeshwary Ma VI,school,85.22398,27.7823,773.9,low
+5046051858,Shree Jwalamukhi Pra V,school,85.03288,27.81829,139.6,low
+5046072853,Shri Sila Devi Ma. Vi,school,85.04232,27.85146,27.1,low
+5046075233,Shree Sapchet Bhumisthan Pra Vi,school,85.10541,28.01461,763.1,low
+5046075234,Shri Dikip Mahadev Pra Vi,school,85.11406,28.00883,737.5,low
+5046080165,Shree Kanyadevi Pra Vi,school,85.08782,28.02918,1172.8,low
+5046083319,Shree Janagyan Niketan Campus,school,85.28811,27.85824,309.7,low
+5046093577,Shree Singh Devi Pra Vi,school,85.2206,27.97121,275.1,low
+5046093988,Shri Mahendra Pra Vi,school,85.30352,27.85092,422.9,low
+5046101813,Shree Kalika Ma Vi,school,85.18053,27.95053,441.6,low
+5046101814,Sundarikyurini Uchha Ma Vi,school,85.16104,27.93667,101.7,low
+5046103246,Shree Jana Sahayog Pra Vi,school,85.34804,27.84398,785.1,low
+5046103334,Seti Devi Ma Vi,school,85.19573,27.95346,698.9,low
+5046113807,Shree Annapurna Panchakanya Pra Vi,school,85.16669,27.8991,80.0,low
+5046121002,Shree Shanti Bidhya Mandir Pra Vi,school,85.13009,27.9327,87.7,low
+5047241367,Shree Bhag Bhairam Pra Vi,school,85.14171,27.95097,451.9,low
+5047244078,Shree Sulakshyana Ma Vi,school,85.15847,27.94758,56.5,low
+5047261647,Shree Panchakanya Ni Ma Vi,school,85.18253,27.83786,704.1,low
+5047268308,Shree Sapta kanya Pra Vi,school,85.1868,27.86698,305.3,low
+5047269719,Shree Suryamati Secondary School,school,85.19944,27.88306,76.4,low
+5047271578,Shree Bagbachhala Pra Vi,school,85.20753,27.84671,547.2,low
+5047278991,Shree Devisthan Pra Vi,school,85.20166,27.85398,602.1,low
+5047287155,Shri Jaleshwar Pra Vi,school,85.3176,27.8217,1161.1,low
+5047304289,Shree Namuna Primary School,school,85.24803,27.83336,1168.5,low
+5047306168,Dandagaun,settlement,85.24934,27.83268,1141.3,low
+5047307593,Shri Jalpa Devi Pra Vi,school,85.25498,27.83112,1034.0,low
+5047308523,Shri Brameshwari Ni Ma Vi,school,85.22418,27.82087,1249.7,low
+5047311786,Shri Krishna Jyoti Pra Vi,school,85.20903,27.80957,1425.7,low
+5047320891,Shree Indrayani Primary School,school,85.22217,27.83668,647.9,low
+5047322945,Shri Sundari kanya Pra Vi,school,85.21683,27.82087,892.7,low
+5047324893,Shree Dhanapati Mahankal Pra Vi,school,85.22691,27.82749,1060.9,low
+5047334983,Shri kalika Devi Ma Vi,school,85.32476,27.82175,1115.1,low
+5047336550,Shree Chanabhume Pra Vi,school,85.33721,27.83295,743.8,low
+5047340107,Shri Panchakanya Bhume Pra Vi,school,85.30952,27.82333,1512.4,low
+5047348129,Shree Ramche Pra Vi,school,85.29035,27.8286,1126.9,low
+5047349357,Shree Sat kanya Pra Vi,school,85.28059,27.82081,1216.3,low
+5047351960,Shree Saraswati Ma Vi,school,85.28498,27.82914,1011.2,low
+5047357270,Shree Thanapati Pra Vi,school,85.28824,27.84736,612.4,low
+5047357271,Shree Jana Pra Vi,school,85.33819,27.85332,519.4,low
+5047365258,Shree Samundra Uchha Ma Vi,school,85.35571,27.84868,834.1,low
+5047366962,Shree Namuna Pra Vi,school,85.36373,27.84398,834.9,low
+5047373790,Shri Shyauri Bhume Pra Vi,school,85.37765,27.85172,859.2,low
+5047378174,Shri Shivapuri Ekata Ni Ma Vi,school,85.37429,27.84204,887.6,low
+5047477330,Shri Shyauri Bhume Uchha Ma Vi,school,85.38753,27.85725,583.1,low
+5047482679,Shree Shivalaya ni. Ma. Vi.,school,85.4163,27.85064,716.2,low
+5047483512,Jwalamukhi PRA .V,school,85.4248,27.84963,850.0,low
+5047485682,Shri Bachhala Pra Vi,school,85.44062,27.85506,1176.4,low
+5047490726,Shri Vishnu Devi Pra Vi,school,85.44691,27.84498,1328.4,low
+5047499368,Shree Hilche Pra Vi,school,85.43933,27.83653,1360.7,low
+5047500196,Shree Sitaram Pra Vi,school,85.43776,27.82958,1259.9,low
+5047505661,Shree Namuna Bal Bikas Kendra,school,85.43112,27.84263,1158.3,low
+5047506877,Shree Bhume Devi Uchha Ma Vi,school,85.42497,27.84362,988.1,low
+5047513838,Shree Borlang Bhume Ni Ma Vi,school,85.41508,27.84107,977.7,low
+5047615157,Shree Shanti Buddha Aadharbhut Pra Vi,school,85.42403,27.83335,1174.2,low
+5047624519,Shree Shivapuri Mahadev PRA.Vi,school,85.40602,27.83067,1086.4,low
+5047624951,Shree Navadeep Jyoti Bal Pra.Vi.,school,85.41614,27.83688,1117.6,low
+5047629925,Shree Chapabote Pra Vi,school,85.40692,27.84684,970.9,low
+5047632858,Shri Maidan Pra Vi,school,85.39185,27.84676,1059.8,low
+5047643638,Shri Bishnu Devi Pra Vi,school,85.38872,27.84785,903.1,low
+5047658670,Shri Ramayan Chap Ma Vi,school,85.40073,27.85243,752.4,low
+5047663021,Shri Shilaka Devi Pra Vi,school,85.40672,27.85787,712.2,low
+5047664630,Shree kholekharkha Ni Ma Vi,school,85.42669,27.86123,1304.7,low
+5047673001,Shree Mangche Bhume Pra Vi,school,85.42273,27.86589,1153.1,low
+5047679274,Shri Chhayadevi Pra Vi,school,85.40453,27.86847,1065.6,low
+5047913160,Shri Thangsang Bhume Pra Vi,school,85.39583,27.87149,973.9,low
+5047925094,Shri Mangala Devi Pra.Vi.,school,85.40496,27.8613,732.1,low
+5047929949,Shree Bhume Devi Pra Vi,school,85.37267,27.87553,849.6,low
+5047956536,Shree Astadevi Pra Vi,school,85.37658,27.86617,626.6,low
+5047960830,Shree Grohithum Bhume Devi Pra Vi,school,85.34567,27.88135,1040.2,low
+5047961331,Shree Mulabari Pra Vi,school,85.35342,27.86577,460.1,low
+5047966536,Shree Janaki Ma Vi,school,85.36776,27.86814,662.1,low
+5047971013,Shree Gyan kunja Pra Vi,school,85.36281,27.87552,904.6,low
+5047974433,Shree Jebrang Pra Vi,school,85.35712,27.87558,937.9,low
+5047985540,Shri Nava Jyoti Pra Vi,school,85.32574,27.87452,704.8,low
+5052628288,Shree Janashakti Pra Vi,school,85.29184,27.97283,1120.5,low
+5052630386,Shree Rajamati Pra Vi,school,85.27098,27.94955,812.9,low
+5052653884,Shree Sita Dharma Pra Vi,school,85.28015,27.93306,752.8,low
+5052655804,Shri Suryamati Pra Vi,school,85.28099,27.91906,175.7,low
+5052667975,Shree Shilakanya Devi Ni Ma Vi,school,85.25031,27.94938,717.0,low
+5052693308,Shree Sapta kanya Pra Vi,school,85.22964,27.91859,455.3,low
+5052703367,Kundala Ni Ma Vi,school,85.24825,27.93691,593.7,low
+5052937087,Jan Jagriti Pra Vi,school,85.26586,27.93458,383.9,low
+5052949125,Ban Devi Pra Vi,school,85.26122,27.93872,391.9,low
+5052956661,Shree Jalpa Yuva Pra Vi,school,85.22751,27.9152,356.1,low
+5052958023,Ganeshthan,settlement,85.24022,27.917,463.3,low
+5052959765,Jalpa Devi Pra Vi,school,85.24069,27.91631,440.9,low
+5052964200,Pancha Kanya Pra Vi,school,85.22378,27.89538,94.8,low
+5052973499,Kanya Devi Pra Vi,school,85.23327,27.89852,115.5,low
+5052976753,Indrayani Ni Ma Vi,school,85.26962,27.90428,185.7,low
+5052990535,Bandevi Pra Vi,school,85.26075,27.88687,190.2,low
+5052997247,Shree Shanti Bidhya Pra.Vi.,school,85.28418,27.88551,557.5,low
+5053011077,Sansari Pra Vi,school,85.30807,27.89425,919.7,low
+5053014219,Shri Mangaladevi Pra.Vi.,school,85.3143,27.88831,1020.9,low
+5053016625,Gambo Dadha Pra Vi,school,85.35419,27.90435,963.7,low
+5053019587,Shree Sundar Kanya Pra.Vi.,school,85.35978,27.90046,983.6,low
+5053020735,Chandra Prabha Pra Vi,school,85.30887,27.9373,450.7,low
+5053023133,Majuwa Pra Vi,school,85.36821,27.90128,903.1,low
+5053024978,Shri Bhume Devi Pra Vi,school,85.31454,27.93186,494.9,low
+5053036137,Nawa Prabhat Pra Vi,school,85.37194,27.93928,1235.4,low
+5053048374,Mahendra Pra Vi,school,85.4134,27.8959,1121.1,low
+5053050100,Beteni,settlement,85.41468,27.89776,1043.6,low
+5053057502,Ujjwal Ni Ma Vi,school,85.39688,27.89985,1010.9,low
+5053061906,Shri Mahadev Ma.Vi,school,85.39133,27.91189,848.9,low
+5053064896,Dhaulagiri Pra Vi,school,85.4018,27.91244,746.1,low
+5053067393,Shree Dupcheswor Ucha Ma Vi,school,85.3885,27.94425,613.8,low
+5053079379,Shri Chana Bhume Pra Vi,school,85.39836,27.97783,1314.3,low
+5053094723,Shri Nabodhya Pra Vi,school,85.3804,27.96802,1188.6,low
+5053102424,Shree Chayan Dadha Pra Vi,school,85.38632,27.95518,972.0,low
+5053104514,Bachhala Ma V,school,85.3955,27.96181,878.5,low
+5053109235,Shree Ghyangphedi Pra Vi,school,85.44031,27.9767,1102.5,low
+5053123452,Shree Janaki Pra Vi,school,85.45009,27.98907,1479.2,low
+5053129890,Shree Surya Kunda Pra Vi,school,85.4628,28.01931,1961.2,low
+5053144702,Shree Mangen Pra Vi,school,85.46054,27.99027,1821.1,low
+5053154761,Shree Indrayani Pra.Vi.,school,85.44628,27.99966,1564.1,low
+5053160243,Rautbesi,settlement,85.40859,27.92096,830.8,low
+5053160634,Shri Bhagwan Pra Vi,school,85.40593,27.92206,887.8,low
+5053168091,Shree Maple Ni Ma Vi,school,85.45696,27.93537,1346.2,low
+5053168182,Shri Chandeswari Pra Vi,school,85.41598,27.92248,987.2,low
+5053169980,Shri Yashodha Pra.Vi.,school,85.42523,27.92328,942.2,low
+5053170719,Shri Bageswari Pra Vi,school,85.44959,27.93556,1319.6,low
+5053184339,Shri Dhaneswari Pra Vi,school,85.4452,27.92089,1175.0,low
+5053184712,Shree Birendra Ma Vi,school,85.46347,27.92962,1296.1,low
+5053190678,Shree Maneswori Pra Vi,school,85.4644,27.90999,1442.2,low
+5053192238,Shri Jana Sahyogh Pra Vi,school,85.4535,27.92567,1282.3,low
+5053194964,Shri Himalaya Pra Vi,school,85.47818,27.93623,1961.9,low
+5053196925,Shri Golphubhanjyang Ma Vi,school,85.47849,27.90269,1655.9,low
+5053199841,Shri Arjun Pra Vi,school,85.45642,27.90801,1156.2,low
+5053203282,Shri Mane Dadha Pra Vi,school,85.43906,27.94941,1998.4,low
+5053211590,Shri Hoimang Manedadha Pra Vi,school,85.45442,27.9033,1192.8,low
+5053215174,Shri Vumesthan Ni Ma Vi,school,85.43767,27.91026,1179.1,low
+5053220222,Shri Sundara Pra Vi,school,85.43537,27.93154,1277.5,low
+5053223356,Shri Nawa Jyoti Pra Vi,school,85.39745,27.94431,987.2,low
+5053224499,Shri Saroswati Ma Vi,school,85.40525,27.92949,1221.7,low
+5053225134,Shri Narayan Pra Vi,school,85.41533,27.9391,1264.0,low
+5053227232,Shri Nawa Gyan Niketan Pra Vi,school,85.40283,27.94589,1166.9,low
+5053230283,Shree Bandevi Pra Vi,school,85.21164,27.89162,430.2,low
+5053234592,Shree Niranjana Pra.Vi.,school,85.23211,27.8915,277.3,low
+5053236005,Shree Sidhi Ganesh Pra Vi,school,85.24095,27.88278,204.5,low
+5053244189,Shree Sarwodevi Pra Vi,school,85.22762,27.88262,494.0,low
+5053252104,Shree Aarukharka Chaap Pra Vi,school,85.25864,27.8485,737.7,low
+5053256756,Shri Namsepuran Pra Vi,school,85.44697,27.9051,1225.1,low
+5053258280,Shree Rastriya Ma Vi,school,85.2517,27.85894,555.0,low
+5053261618,Shr Mahendra Ma Vi,school,85.13294,27.90547,70.2,low
+5053263672,Shri Sansari Devi Pra Vi,school,85.11944,27.91071,325.7,low
+5053266732,Shree Naya Nepal Pra Vi,school,85.12467,27.91943,396.0,low
+5053271930,Shri Tindhare Pipaldanda Ma Vi,school,85.11476,27.9168,588.5,low
+5053274548,Shri Bhumesthan Pra Vi,school,85.09671,27.9126,847.9,low
+5053282537,Shri Bageshwari Pra V,school,85.11019,27.91342,627.8,low
+5053285356,Shri Mulabari Pra Vi,school,85.11363,27.89725,407.4,low
+5053310488,Shree Bagha Vairab Pra.Vi,school,85.07391,27.9168,1003.8,low
+5053324748,Shree Shankhadevi Uchha Ma Vi,school,85.05683,27.89838,601.6,low
+5053328729,Shree Bhume Devi Pra Vi,school,85.05635,27.91259,684.1,low
+5053333107,Shri Dakschinkali Pra V,school,85.09893,27.90741,645.2,low
+5053336585,Shree Bageshwori Ni Ma Vi,school,85.08479,27.90028,415.8,low
+5053338277,Shree Bhamara Ni Ma Vi,school,85.08057,27.89238,535.6,low
+5053345081,Shree Chakra Devi Pra V,school,85.05774,27.9155,811.9,low
+5053351129,Shree Jana Chetana Pra V,school,85.03965,27.90934,821.1,low
+5053352895,Shree Dangsing Ma Vi,school,85.03855,27.90508,749.3,low
+5053354215,Shree Panchamilan kala devi Ni Ma Vi,school,85.02416,27.91689,1051.7,low
+5053369581,Shree Chandra Nayan Pra.Vi.,school,85.02272,27.90907,831.3,low
+5053935155,Haibung,settlement,85.46574,27.82071,,not near a flood path
+5055188732,Shree Bhanjyangkhadka Pra Vi,school,85.02059,27.89129,878.1,low
+5055194408,Shri Hastikeswar Baiyakarna Lilanath Pra Vi,school,85.00735,27.8772,649.7,low
+5055204026,Taruka Shri Krishna Campus,school,85.0122,27.86631,490.0,low
+5055204062,Shree Raluka Devi Pra Vi,school,85.02284,27.88609,602.5,low
+5055208445,Shree Jalpa Devi Nimnamadyamik School,school,85.03944,27.89836,449.2,low
+5055210070,Shree Shilasita Pra.Vi.,school,85.12928,27.83536,842.4,low
+5055210683,Shree Gaudeshwor Primary School,school,85.04549,27.91876,1160.7,low
+5055212146,Shree Saraswoti Prarthmik School,school,85.03255,27.91835,1169.0,low
+5055212678,Shri Pipal Danda Secondary School,school,85.00057,27.88918,656.7,low
+5055212679,Shri Namuna Janajagriti Pra Vi,school,85.00669,27.86859,516.7,low
+5055213382,Shree Chandi Ma. Bi.,school,85.042,27.87,531.4,low
+5055213421,Shree Saraswoti Ni Ma Vi,school,85.0218,27.87705,677.1,low
+5055214876,Shree Annapurna Pra Bi,school,85.04949,27.86707,427.5,low
+5055215239,Shree Chakreswor Pra Bi,school,85.05698,27.8711,443.2,low
+5055224610,Shri Seti Devi Pra Bi,school,85.0874,27.8625,65.6,low
+5055225686,Shree Utpaneswor Pra Bi,school,85.08019,27.83664,529.1,low
+5055227421,Shri Raktakali Primary School,school,85.13151,27.87301,118.7,low
+5055229415,Shree Malika Madyamik School,school,85.07997,27.83054,744.4,low
+5055235498,Shree Gaulingeshwor Ma.Vi.,school,85.06913,27.81084,729.4,low
+5055240399,Shree Bandevi Ni Ma Bi,school,85.07433,27.79733,560.8,low
+5055242311,Shree Nepal Ghedung Pra Bi,school,85.0745,27.82608,675.6,low
+5055243254,Shree Kalyanidevi Higher Secondary School,school,85.10692,27.84926,423.7,low
+5055250731,Shree Bageswori Pra Bi,school,85.09906,27.84862,350.1,low
+5055255859,Shri Janasewa Lower Secondary School,school,85.0897,27.85368,64.3,low
+5055265438,Shree Dhandakharka Pra.Vi.,school,85.02268,27.90179,532.7,low
+5055273573,Shri Tarkeshwar Pra.Vi.,school,84.99986,27.89793,752.6,low
+5055275507,Shri Gorakhnath Ni. Ma.Vi.,school,85.00601,27.8732,624.2,low
+5055276919,Shri Ganeshman Singh Memorial Primary School,school,85.02767,27.84914,2.2,HIGH
+5055276933,Shree B.P.Smriti Pra.Vi.,school,85.00074,27.86502,451.4,low
+5055278965,Shri Shahid Prashansha Pra Vi.,school,85.00513,27.85267,111.5,low
+5055281479,Shree Vaisnabee Pra Bi,school,85.0793,27.86603,177.4,low
+5055287476,Shree Bhairab Kunda Pra Bi,school,85.03888,27.84259,502.8,low
+5055300883,Shri Chandi Ni.Ma.Vi.,school,85.08063,27.85765,12.6,MODERATE
+5055527657,Shree Pimaltar Uchcha Ma.Vi.,school,85.0193,27.83904,31.3,low
+5055528661,Shree Ujjwal Tara Pra. Vi.,school,85.11635,27.82434,1108.9,low
+5055534391,Shree Mahamaya Ni.Ma.Vi.,school,85.13201,27.84658,508.4,low
+5055547069,Shree Mahadev Ni.Ma.Vi.,school,85.11538,27.83151,1089.8,low
+5055550836,Shree Janasahabhagita Pra.Vi.,school,85.12025,27.84239,592.8,low
+5055552653,Shree Jana Sahayogi Pra. Vi.,school,85.09829,27.83839,728.1,low
+5055567489,Shree Panchase Ma.Vi.,school,85.09368,27.8139,1075.0,low
+5055580909,Shree Tilakeshwor Prastabit Ni.Ma.Vi.,school,85.10952,27.81264,1090.3,low
+5055601519,Mahadev Multiple Campus,school,85.06032,27.85229,36.7,low
+5055607709,Shree Balkumari Pra.Vi.,school,85.14115,27.83949,767.8,low
+5055630790,Shri NawaDurga Bhawani Ni.Ma. Vi,school,85.21076,27.83029,1021.2,low
+5055641967,Shree Panchkanya Raktakali Pra Vi,school,85.20166,27.82502,1242.2,low
+5055685694,Kumari Namuna Campus,school,85.15644,27.77749,574.9,low
+5055711055,Shree Gram Sewa Bidyashram Uchha Ma V,school,85.04813,27.94751,774.6,low
+5055752417,Shree Rastriya Pra V,school,85.06723,27.94508,449.9,low
+5055832303,Shree Dhaneshwori Pra V,school,85.06042,27.9573,1026.3,low
+5055840858,Shree Jana Samudayik Pra V,school,85.06367,27.84255,399.4,low
+5055843295,Shri Saptakanya Pra V,school,85.29414,27.94314,656.7,low
+5055847352,Shree Arukharka Ma V,school,85.17551,27.81305,1184.4,low
+5055853506,Shree Sahanti Bidhya Pra V,school,85.15132,27.82236,832.0,low
+5055857476,Shree Belkot Bhanjyang Ma V,school,85.15718,27.8091,1263.0,low
+5055871471,Shree Mandredhunga Pra V,school,85.1299,27.88648,25.0,low
+5055999567,Shri Birendra Ma V,school,85.10145,27.8894,353.9,low
+5056002082,Shri Sundaradevi Pra V,school,85.10842,27.88436,181.9,low
+5056006258,Shree Gaurikharka Ni Ma V,school,85.18967,27.79278,1037.7,low
+5056011812,Shree Bageshwori Pra V,school,85.19824,27.77663,655.2,low
+5056015639,Shree Kalika Ma V,school,85.18291,27.78594,651.9,low
+5056017880,Shree Maneghang Pra V,school,85.18193,27.80015,825.6,low
+5056021527,Shree Mangala Devi Pra V,school,85.20702,27.79896,1138.8,low
+5056022077,Shree Navshrijanshil Pra.Vi.,school,85.20692,27.78118,685.5,low
+5056031146,Shree Dudhe Devi Pra V,school,85.28961,27.94449,823.0,low
+5057815963,Shree Indreshwor Ni Ma V,school,85.04569,27.82893,514.4,low
+5057823335,Shree Ganesh Sthan Pra V,school,85.03198,27.82965,512.6,low
+5057829568,Shree Mahadev Uchha Ma V,school,85.01409,27.81053,5.0,HIGH
+5057844489,Shree Ganesh Ba.Bi. Kendra,school,85.05503,27.84224,329.6,low
+5057844529,Shree Saraswati Ni.Ma.Vi,school,85.07616,27.8472,255.0,low
+5057849364,Shree Bhumedevi Pra V,school,85.05061,27.88416,449.2,low
+5057857080,Shree Nawa Jyoti Pra V,school,85.07119,27.88135,324.9,low
+5057863950,Shri Kalyan Pra V,school,85.10573,27.94331,409.2,low
+5057865174,Shree Nila Saraswati Ni Ma V,school,85.06492,27.89449,639.8,low
+5057873604,Shri Bageshwari Ni Ma V,school,85.08825,27.9331,526.6,low
+5057888921,Shri Sundaradevi Pra V,school,85.08601,27.9478,596.9,low
+5057897540,Shri Pragatishil Pra V,school,85.09696,27.93272,404.2,low
+5057903290,Shri Kalika Pra V,school,85.09373,27.9425,219.3,low
+5057905877,Shree Kanya Devi Ni Ma V,school,85.11757,27.94625,528.9,low
+5057911357,Shree Ajingare Uchha Ma V,school,85.11925,27.93473,104.4,low
+5057917715,Shri Srijana Pra V,school,85.09569,27.93948,236.3,low
+5057917882,Shri Srijanshil Pra V,school,85.11039,27.92993,378.8,low
+5057921182,Shree Bag Bachhala Mahadev Pra V,school,85.09217,27.89571,542.0,low
+5057923620,Shri Jalapadevi Pra V,school,85.10394,27.87228,266.6,low
+5057932148,Shri Chandeshwari Pra V,school,85.09041,27.87772,512.1,low
+5063316249,Shree Pokhari Ni Ma V,school,85.13077,27.79257,1167.7,low
+5063323570,Shree Shramik Ni Ma V,school,85.16756,27.77756,585.9,low
+5063329162,Shree Laxmishwori Ma V,school,85.1266,27.78355,887.3,low
+5063332608,Shree Nawa Jyoti Ni Ma V,school,85.12114,27.77684,628.8,low
+5063334414,Shree Bikas Ni Ma V,school,85.10102,27.79398,928.2,low
+5063338868,Shree Khaniyakharka Ni Ma V,school,85.17067,27.78773,864.0,low
+5063340876,Shree Chitmare Ni Ma V,school,85.14776,27.79458,1054.1,low
+5063345403,Shree Ganesh Pra V,school,85.13736,27.77592,599.9,low
+5063347649,Shree Krishna Pra V,school,85.13671,27.78514,896.6,low
+5063350805,Shri Chandeswori Pra V,school,85.30223,27.9519,515.8,low
+5063351558,Shree Dhude Devi Ni Ma V,school,85.2938,27.96146,947.1,low
+5063354617,Shree Kalika Devi Pra V,school,85.29048,27.94644,727.3,low
+5063359204,Shree Nava Jeevan Technical School,school,85.20057,27.83832,940.4,low
+5063361988,Shree Shiladevi Pra. Vi.,school,85.20556,27.87406,196.2,low
+5063377910,Shree Bhrikuti Ma. Vi.,school,85.16655,27.87126,451.1,low
+5063384303,Shree Parijat Pra.Vi.,school,85.13493,27.94087,449.6,low
+5063385225,Shree Kalika Ni.Ma.Vi,school,85.16668,27.83421,796.8,low
+5063390385,Shree Trishuli Pra.Vi.,school,85.15033,27.9447,105.7,low
+5063391933,Shree Saraswoti Pra.Vi.,school,85.1562,27.85929,253.4,low
+5063397417,Shri United Ni.Ma.Vi.,school,85.14381,27.89948,80.3,low
+5063398787,Shri Mahalaxmi Pra.Vi.,school,85.13673,27.88631,64.6,low
+5063401257,Shree Ganesh Surya Pra.V,school,85.17711,27.88645,55.4,low
+5063403864,Shree Kalika Devi Pra Vi,school,85.24549,27.87214,379.7,low
+5063406113,Shree Siddhi Ganesh Pra Vi,school,85.27546,27.85736,377.7,low
+5063407242,Shree Lamagaun Primary School,school,85.23769,27.84403,1076.6,low
+5063407920,Shree Bachchala Ni Ma Vi,school,85.34047,27.8703,591.1,low
+5063409162,Shree Shrijanshil Bal Bikas Kentra,school,85.34722,27.87792,793.9,low
+5063410055,Shree Nepane Pra Vi,school,85.38254,27.87035,883.0,low
+5063410097,Shree Amar Pra Vi,school,85.29242,27.83532,949.7,low
+5063413873,Shree Sundara PRA Vi,school,85.29627,27.87386,472.5,low
+5063414769,Shree Jalpa Devi Ni Ma Vi,school,85.38168,27.86379,573.6,low
+5063415157,Shri Mahendra Uchha Ma Vi,school,85.39574,27.8616,689.0,low
+5063423173,Shri Garwasi Lower Secondary School,school,85.20153,27.8157,1587.0,low
+5063424307,Shree Jana Chetana Bal Bikas kendra,school,85.23409,27.8627,467.0,low
+5063437036,Shree Birendra Primary School,school,85.26637,27.84639,733.0,low
+5063437738,Shree kshetrapal Lower Secondary School,school,85.23527,27.86779,396.1,low
+5063441826,Shree Sundaradevi Pra Vi,school,85.17697,27.97627,150.3,low
+5063447261,Shree Sundara Devi English School,school,85.17133,27.9719,179.2,low
+5063573700,Shree Durgam Tara Pra Vi,school,85.14544,28.08524,1602.9,low
+5063598297,Shri Nuchet Pra Vi,school,85.12865,28.01794,1290.9,low
+5063607033,Shri kalika Bhume Pra Vi,school,85.0932,28.03729,1187.9,low
+5063612351,Shree Mahakali Pra Vi,school,85.18276,27.93739,353.9,low
+5063613276,Shree Chetana Primary School,school,85.17137,27.96187,11.9,MODERATE
+5063622342,Shree Siddheshwor Pra Vi,school,85.19509,27.94937,516.3,low
+5063625610,Shree Shanti kalyan Ni Ma Vi,school,85.21295,27.95492,725.1,low
+5063630818,Shree Bachchala Devi Ma Vi,school,85.15618,27.96649,371.5,low
+5063635247,Shree Lachyang Pra Vi,school,85.2873,27.96267,1004.8,low
+5063636134,Shree Mangala Devi Ni Ma Vi,school,85.27377,27.95406,1012.7,low
+5063636712,Nergu Bhumi Pra Vi,school,85.30554,27.96996,1011.3,low
+5063638629,Shri Bigyan Uchha Ma Vi,school,85.28905,27.93472,724.9,low
+5063640957,Jana Kalyan Pra. Vi.,school,85.29421,27.92284,356.5,low
+5063642565,Shree Nawa Prakash Secondary School,school,85.19549,27.89535,213.5,low
+5063645192,Shree Shakti Pra Vi,school,85.20954,27.87882,204.1,low
+5063647530,Shree Mahendra Uchha Ma Vi,school,85.26513,27.85938,449.4,low
+5063649713,Shree Arunodaya Lower Secondary School,school,85.24556,27.85057,809.6,low
+5063650004,Shri Dupcheswori Pra Vi,school,85.31408,27.86899,475.8,low
+5063652040,Shri Namaruna Devi Pra Vi,school,85.29833,27.88275,769.3,low
+5086621424,Resuo,settlement,85.37822,28.28032,9.1,HIGH
+5108098894,Bangxong,settlement,85.28304,28.41878,1082.5,low
+5108100855,Kyirong community,settlement,85.328,28.39372,984.1,low
+5113078121,Galchi Bagar Resort,lodge / hotel,85.00483,27.80297,9.1,HIGH
+5128818411,"Hello Three Brothers, Homestay & Lunch Point",lodge / hotel,85.39725,28.16215,601.9,low
+5128818416,Super view guesthouse,lodge / hotel,85.39727,28.16246,618.0,low
+5128860916,Sherpa guesthouse,lodge / hotel,85.39675,28.16255,605.1,low
+5132988277,Dopuggyêpug,settlement,85.30421,28.39783,1062.7,low
+5133003252,Tobu,settlement,85.30873,28.39881,1069.8,low
+5160242949,Shree Gauri Shankar Ma VI,school,84.95366,27.87895,684.5,low
+5181284528,Siran Bazzar Chowk,settlement,84.90175,27.90835,,not near a flood path
+5181440718,Patle,settlement,84.94724,27.88265,925.9,low
+5181505021,Langtang View Guest House,lodge / hotel,85.26948,28.16313,752.2,low
+5183048121,Himalyan Guest House,lodge / hotel,85.36305,28.11796,1349.4,low
+5183048221,Himalaya Sherpa Hotel & Resort,lodge / hotel,85.47249,28.04226,3214.4,low
+5190630980,Kusunde Gau,settlement,84.91293,27.86158,,not near a flood path
+5215871034,Bhorlemani Danda,settlement,84.90522,27.95317,,not near a flood path
+5232229621,Hotel Ki-yang,lodge / hotel,85.29594,28.1126,734.0,low
+5232229721,Sunrise Hotel,lodge / hotel,85.2957,28.1127,741.0,low
+5235619896,Pipaltar,settlement,85.12812,27.86558,136.2,low
+5240263143,Riverside Hotel Gumnachok,lodge / hotel,85.44151,28.18174,0.0,HIGH
+5240263317,Tibet Guest House,lodge / hotel,85.42983,28.16129,0.0,HIGH
+5240263318,Hotel Jungle View,lodge / hotel,85.42989,28.16142,14.8,MODERATE
+5240263319,Origin Lama Hotel,lodge / hotel,85.42981,28.16154,14.8,MODERATE
+5240263320,Lama Guest House,lodge / hotel,85.43014,28.1618,7.3,HIGH
+5240263321,Friendly Guest House,lodge / hotel,85.42943,28.16107,4.2,HIGH
+5240263322,Sherpa Hotel,lodge / hotel,85.4296,28.16106,0.0,HIGH
+5240267115,Hotel Woodland & Restaurant,lodge / hotel,85.44353,28.18563,0.0,HIGH
+5240267190,Thangshyap Tibetan Guest house,lodge / hotel,85.4752,28.20791,91.7,low
+5241885073,Moonlight Guest House,lodge / hotel,85.56744,28.21212,72.3,low
+5250155204,Shanti Tol,settlement,84.90272,27.90845,,not near a flood path
+5308182921,Mountain View Hotel & Lodge,lodge / hotel,85.35465,28.13378,1076.8,low
+5411466640,Pangling,settlement,85.28106,28.13125,985.6,low
+5431003021,Hotel Himalayan 3 Brothers Guest House,lodge / hotel,85.36067,28.14287,562.2,low
+5474823173,Daadagaun,settlement,84.90055,27.87608,,not near a flood path
+5477186870,Handikhola Gaun,settlement,84.90533,27.87936,,not near a flood path
+5477186874,Kafachaap Gaun,settlement,84.90677,27.87243,,not near a flood path
+5477186875,PEEPALCHAAP,settlement,84.90069,27.8785,,not near a flood path
+5502417921,"Saraswati Secondary School, Galchhi 1",school,84.99359,27.82102,559.8,low
+5532394021,abandoned hut,lodge / hotel,85.38409,27.81241,2262.3,low
+5545635023,Nyingma Guesthouse,lodge / hotel,85.29964,28.18346,281.2,low
+5563558821,Marigold Guest House,lodge / hotel,85.5086,28.216,119.9,low
+5567989025,Hotel Buddha,lodge / hotel,85.36113,28.14411,544.7,low
+5580249026,Guest House,lodge / hotel,85.37391,28.2637,25.0,MODERATE
+5589843326,Mini Gosaikunda hotel and lodge,lodge / hotel,85.31976,28.09772,703.0,low
+5593408925,"North Base Camp 4,330m",lodge / hotel,85.57265,28.18506,467.9,low
+5593409025,Camping,lodge / hotel,85.67624,28.21436,176.8,low
+5639620425,karmu guest house,lodge / hotel,85.35758,28.1282,1039.6,low
+5641039123,Chiti Health Post चीती स्वास्थ्य केन्द्र,health facility,85.24555,27.98744,700.2,low
+5651307969,Rasuwa District Hospital,health facility,85.29648,28.11044,798.5,low
+5651350813,Shree Rasuwa Secondary School,school,85.29529,28.11282,738.6,low
+5653611291,Highland HS School,school,85.29972,28.11141,688.6,low
+5675453061,Nima Dai Hotel,lodge / hotel,85.31503,28.1681,600.0,low
+5710888015,खार्चुङ,settlement,85.53587,27.98713,,not near a flood path
+5838644328,Yaruphant,settlement,84.9083,28.32652,,not near a flood path
+6004809185,White House,lodge / hotel,85.33726,28.16441,35.2,low
+6004809187,Kerung Himalaya,lodge / hotel,85.33709,28.1641,31.9,low
+6004809188,Sunrise,lodge / hotel,85.33694,28.16294,19.3,MODERATE
+6004823685,New Yala Peak Guesthouse,lodge / hotel,85.33672,28.16259,12.8,MODERATE
+6006658687,Norling Guest house,lodge / hotel,85.35854,28.17701,806.8,low
+6006680787,Peaceful Guesthouse,lodge / hotel,85.35813,28.17576,784.8,low
+6006680788,Surka View Point Guesthouse,lodge / hotel,85.36113,28.17242,941.6,low
+6006702285,Super view point,lodge / hotel,85.3586,28.17682,802.0,low
+6006702286,Tíbet Guest House,lodge / hotel,85.35887,28.17656,805.4,low
+6019162723,Ripchet,settlement,84.97286,28.46776,,not near a flood path
+6021110186,Traveler's,lodge / hotel,85.5097,28.21535,124.5,low
+6021110386,Solukhumbu Sherpa Guest House,lodge / hotel,85.52877,28.21393,49.7,low
+6021110387,Me very happy Guesthouse,lodge / hotel,85.52599,28.21534,53.4,low
+6021110388,Golden holiday's,lodge / hotel,85.51902,28.21548,62.1,low
+6021110389,Tibetan,lodge / hotel,85.508,28.21581,110.0,low
+6021110390,Himalayan homestay,lodge / hotel,85.50841,28.21617,121.0,low
+6021110391,Yak & Yeti,lodge / hotel,85.5084,28.21592,119.9,low
+6021110392,Glacier,lodge / hotel,85.50878,28.21596,119.9,low
+6021110394,Hotel Pairo River View,lodge / hotel,85.37831,28.15233,0.0,HIGH
+6021110586,Hotel Panorama & Restaurant,lodge / hotel,85.49574,28.21461,155.5,low
+6021110587,Langtang View Guest House,lodge / hotel,85.49669,28.215,153.3,low
+6021110589,Monastery Guesthouse,lodge / hotel,85.56554,28.21417,82.9,low
+6021110592,Nima Guesthouse,lodge / hotel,85.52079,28.21586,62.3,low
+6021110593,Mountain dreams,lodge / hotel,85.5078,28.21506,108.4,low
+6021110594,Lhasa Hotel & Lodge,lodge / hotel,85.50817,28.21591,119.9,low
+6021110595,Sunrise,lodge / hotel,85.50931,28.215,123.1,low
+6021110885,Hotel Tibetan,lodge / hotel,85.46041,28.20058,22.1,MODERATE
+6021112685,Lantang View,lodge / hotel,85.50895,28.21588,121.0,low
+6021324686,Village view,lodge / hotel,85.36436,28.14278,444.3,low
+6021324687,Ganesh Himal,lodge / hotel,85.3603,28.14229,573.9,low
+6021344685,Tibetan friendly,lodge / hotel,85.36186,28.1447,521.2,low
+6021345086,Hotel Snowfall,lodge / hotel,85.36039,28.14285,576.8,low
+6021719286,Sarina Homestay,lodge / hotel,85.31305,28.12993,529.5,low
+6021745587,Namaste,lodge / hotel,85.36096,28.14354,559.9,low
+6021745588,Krishi Rainbow trout fish farm Hotel and Lodge,lodge / hotel,85.31588,28.13047,538.7,low
+6049947829,Hotel Sherpa,lodge / hotel,85.33911,28.11087,2033.6,low
+6049947830,Sunrise Hotel,lodge / hotel,85.44859,27.82521,1714.1,low
+6049947831,Lama Guest House,lodge / hotel,85.45999,27.85861,1372.5,low
+6078496885,Lama Guest House,lodge / hotel,85.45991,27.85859,1372.5,low
+6091663685,Gyalbo Guest House,lodge / hotel,85.30522,28.16859,816.8,low
+6105049586,Goljung Danda Chhamgang Hotel & Lodge,lodge / hotel,85.32208,28.1665,753.9,low
+6105049686,Cherka hotel & waterfall view point,lodge / hotel,85.29844,28.1951,553.7,low
+6122757285,Hello Trekkers Home Mountain Lodge,lodge / hotel,85.39597,28.1633,639.9,low
+6126198687,Hotel Nuwakot View,lodge / hotel,85.16544,27.91624,454.9,low
+6130721681,Margar,settlement,85.24464,28.44089,1210.5,low
+6132615119,Langqu,settlement,85.36212,28.40653,1073.7,low
+6132615148,Congdü,settlement,85.2981,28.41487,1080.6,low
+6167755186,Armed Military Camp आर्मी ब्यारेक,lodge / hotel,85.20759,27.99863,998.3,low
+6167759585,Kalika Himalaya Campus कालीका हीमालय क्याम्पस,school,85.20447,27.99678,904.7,low
+6233989385,Hotel Diamond,lodge / hotel,85.14715,27.89825,100.5,low
+6237345985,Sunrise Guest House,lodge / hotel,85.56772,28.21197,73.6,low
+6336189486,होटल ग्रिन हिल,lodge / hotel,85.3401,28.1107,2038.2,low
+6411587085,Groud,school,84.99171,27.83306,700.8,low
+6440175487,Hotel Garden Inn,lodge / hotel,85.33748,28.16329,7.8,HIGH
+6440190189,Tamang Home,lodge / hotel,85.26834,28.16129,846.0,low
+6482039188,Dragon Guest House,lodge / hotel,85.52068,28.21604,62.3,low
+6646454833,Tarakeshwar,settlement,85.30007,27.76466,,not near a flood path
+6691854175,View Point Resort,lodge / hotel,85.34289,28.16499,13.0,MODERATE
+6702194041,Chimti,settlement,85.6608,27.98054,,not near a flood path
+6746665085,Dhunche national guesthouse,lodge / hotel,85.29688,28.11212,729.3,low
+6869638486,Buena Vista Guest House,lodge / hotel,85.49724,28.21554,152.4,low
+6869638586,Himalayan Hilton,lodge / hotel,85.56551,28.2144,82.9,low
+6875221785,Mungkank kharka village,lodge / hotel,85.3632,28.11803,1346.3,low
+6895585585,Dai,lodge / hotel,85.10907,27.85891,0.5,HIGH
+6911614385,Mendo Family Home Stay,lodge / hotel,85.56795,28.21256,79.5,low
+6917885286,Souvenir Boarding Schoolसुभेन,school,85.14675,27.90262,87.8,low
+6923926385,Hotel sunset view,lodge / hotel,85.34676,28.12789,1542.5,low
+6924492885,Ling Ling Homestay,lodge / hotel,85.35704,28.2111,145.0,low
+6953285185,HOTEL GREEN JUNGLE VIEW,lodge / hotel,85.3381,28.1412,971.8,low
+6964194485,Hotel 7 Km,lodge / hotel,85.16538,27.91651,452.0,low
+6977153985,Potala Homestay,lodge / hotel,85.36852,28.19829,692.1,low
+6994682600,Baluwapati Chowk,settlement,85.31795,27.75036,,not near a flood path
+7003788285,Lovely Guest House & Lodge,lodge / hotel,85.49751,28.21597,174.5,low
+7010424785,Avi hotel and lodge,lodge / hotel,85.18637,27.97405,13.0,MODERATE
+7130537185,Kalika Community Hospital कालिका सामुदायिक अस्पताल,health facility,85.20346,27.99378,893.3,low
+7189035785,Sonam Guest House & Restaurant,lodge / hotel,85.37393,28.2643,8.5,HIGH
+7194454185,Hotel Yangkhil,lodge / hotel,85.3742,28.26463,9.3,HIGH
+7255075260,Deurali,settlement,84.925,27.85475,1053.1,low
+7276232285,Langatang View Guest House,lodge / hotel,85.26944,28.16328,763.1,low
+7320718995,Chipling,settlement,85.45584,27.8687,,not near a flood path
+7940743986,Shree Pioneer secondary boarding school,school,85.1694,27.96475,26.1,low
+8168398718,New Prince Hotel & Lodge,lodge / hotel,85.26734,27.814,1592.2,low
+8288104874,Reshon Hotel,lodge / hotel,85.14347,27.91167,78.5,low
+8299114718,Nawakunta Gaunpalika Quarter Office,lodge / hotel,85.27479,28.00686,707.7,low
+8378384476,Chhokangparo,settlement,85.11619,28.58382,,not near a flood path
+8416436734,Salê,settlement,85.44592,28.37363,131.5,low
+8435208930,Nawalpur,settlement,84.91071,27.8494,,not near a flood path
+8463761039,Samundratar,school,85.38466,27.91966,490.0,low
+8582685217,SHIVAPURI STADIUM,school,85.32316,27.85575,384.7,low
+8669620481,Ribarma,settlement,85.62896,27.99956,,not near a flood path
+8675720583,Lawadun,settlement,85.11616,28.17346,,not near a flood path
+8675720584,Kamingau,settlement,85.1004,28.18337,,not near a flood path
+8699093053,Tinghare,settlement,85.79022,27.82737,,not near a flood path
+8699093054,Shermatan,settlement,85.79678,27.83304,,not near a flood path
+8701271583,Simle,settlement,85.77339,27.83232,,not near a flood path
+8701271585,Damsin,settlement,85.79246,27.81361,,not near a flood path
+8701271588,Sera,settlement,85.76194,27.8124,,not near a flood path
+8701271590,Jarkebari,settlement,85.74998,27.79655,,not near a flood path
+8701271591,Kalleri,settlement,85.77724,27.78864,,not near a flood path
+8701271592,Tatindada,settlement,85.76493,27.79109,,not near a flood path
+8701271593,Simalbote,settlement,85.76477,27.78276,,not near a flood path
+8701271595,Kerabari,settlement,85.7748,27.77835,,not near a flood path
+8701271596,Dadagau,settlement,85.7896,27.7739,,not near a flood path
+8701271597,Chilaune,settlement,85.79971,27.7817,,not near a flood path
+8701271601,Adhamara,settlement,85.78434,27.75744,,not near a flood path
+8701271603,Dhuskot,settlement,85.79262,27.79529,,not near a flood path
+8701271604,Kattike,settlement,85.77857,27.81568,,not near a flood path
+8701271606,Sugeli,settlement,85.7651,27.90755,,not near a flood path
+8701271607,Nampha,settlement,85.76355,27.91556,,not near a flood path
+8701748454,Khalde,settlement,85.75833,27.82603,,not near a flood path
+8701748455,Chepegau,settlement,85.7564,27.83359,,not near a flood path
+8701748456,Tarke,settlement,85.75618,27.88851,,not near a flood path
+8701748458,Paku,settlement,85.78076,27.90503,,not near a flood path
+8719151117,community health services,health facility,85.16853,27.96716,53.3,low
+8725224587,Bisteswar,settlement,85.78082,27.7856,,not near a flood path
+8725224588,Dhuskot Banche,settlement,85.79778,27.80006,,not near a flood path
+8763365715,Ghunga,settlement,85.7783,27.88766,,not near a flood path
+8766913611,Deurali,settlement,85.76047,27.85557,,not near a flood path
+8766913621,Selangbari,settlement,85.7532,27.85473,,not near a flood path
+8766913648,Mahabhir,settlement,85.76003,27.84725,,not near a flood path
+8766913929,Chyakhur,settlement,85.73806,27.84345,,not near a flood path
+8766914171,Chhigu,settlement,85.72202,27.84884,,not near a flood path
+8767004029,Selangbari,settlement,85.748,27.8456,,not near a flood path
+8771293878,Khadka Tole,settlement,85.61485,27.86974,,not near a flood path
+8775459240,Tin Dhara,settlement,85.59804,27.89615,,not near a flood path
+8776902152,BASNET TOLE,settlement,85.65934,27.92412,,not near a flood path
+8952787381,Keureni,settlement,85.20144,27.8385,917.0,low
+9201409069,Chhaharekharka,settlement,85.25716,28.2951,2478.7,low
+9334263356,Shree Sankhadevi Ma. Vi.,school,84.94644,27.88221,923.4,low
+9515699117,Paschim Nepal Hotel and Restaurant,lodge / hotel,85.04569,27.76335,127.3,low
+9515699118,Raju Hotel,lodge / hotel,84.95788,27.81473,38.5,low
+9518260517,Shivapuri Jungle View Resort,lodge / hotel,85.44719,27.82609,1650.6,low
+9519236617,The Rising Village Higher Secondary School,school,84.99462,27.7991,22.9,MODERATE
+9640975459,Lama hotel,settlement,85.43027,28.16143,0.0,HIGH
+9640975460,Chhunama,settlement,85.44364,28.18554,0.0,HIGH
+9640975461,Pering Kharka,settlement,85.45676,28.19773,11.7,MODERATE
+9658375177,Numtha,settlement,85.64298,28.20314,36.8,low
+9721808417,Langtang health post 2022,health facility,85.51913,28.21553,62.1,low
+9724375017,Three Sister Restaurant & Lodging,lodge / hotel,85.33953,28.11059,2029.7,low
+9724375117,Hotel Peace Lodge,lodge / hotel,85.33984,28.11058,2034.0,low
+9778852620,Four Sister Homestay,lodge / hotel,85.29595,28.14251,593.4,low
+9876454580,Hotel Recreation,lodge / hotel,85.27429,27.8058,1287.6,low
+9963623204,Sisdole,settlement,85.24926,27.78144,777.5,low
+9963623205,Banchare Danda,settlement,85.22921,27.77789,706.2,low
+9987524057,Deuba Chowk stop,settlement,85.36107,27.77484,,not near a flood path
+9999371550,Phoolbari Tole,settlement,85.36455,27.77486,,not near a flood path
+9999371551,Bista Tole,settlement,85.3651,27.77346,,not near a flood path
+9999414697,Ganesh School Chowk,settlement,85.35195,27.76087,,not near a flood path
+9999414699,Chapali Chowk,settlement,85.35565,27.76758,,not near a flood path
+10043917783,Ganesh Himal Hotel & Restaurant,lodge / hotel,85.36021,28.14246,588.0,low
+10044247100,Peace Lodge and Restaurant,lodge / hotel,85.36035,28.14242,573.9,low
+10046423038,Hotel Lovely Morning View,lodge / hotel,85.35567,28.13438,1022.9,low
+10046431951,Shree Nepal Rashtriya Basic School,school,85.35995,28.14212,594.9,low
+10046807024,Hotel Red Panda,lodge / hotel,85.34046,28.11049,2028.0,low
+10046814461,The Hotel Yak & Nak,lodge / hotel,85.34084,28.11066,2039.3,low
+10162040560,Sisneri,settlement,85.21532,27.81278,1164.4,low
+10162298906,Jagari,settlement,85.20946,27.80937,1440.7,low
+10164142117,Famous Farm,lodge / hotel,85.16476,27.92122,486.5,low
+10169139602,Ningale,settlement,85.22603,27.81829,1276.8,low
+10171050627,Mendo Family Homestay,lodge / hotel,85.56785,28.2123,76.1,low
+10207187270,"National Rainbow Trout Research Station, Dhunche",settlement,85.30472,28.11041,572.0,low
+10207223745,"Pasture and Fodder Research Station, Dhunche",settlement,85.30212,28.11239,596.6,low
+10207501517,Pema Guest House,lodge / hotel,85.36659,28.19775,660.4,low
+10259658309,Hotel Samsara,lodge / hotel,85.51282,28.21636,169.6,low
+10266628276,Panchpokhari Thangpal,settlement,85.71708,28.04123,,not near a flood path
+10266634915,Mulkharka,settlement,85.64264,27.84603,,not near a flood path
+10266637632,Melamchi,settlement,85.57613,27.8293,,not near a flood path
+10268957529,Gobre,settlement,85.67217,27.86201,,not near a flood path
+10315965842,Shree Mahendra Secondary School,school,85.21449,27.86961,499.9,low
+10315980573,Rukar,settlement,85.24432,28.45318,1247.6,low
+10315980574,Drotang,settlement,85.21935,28.50852,1536.8,low
+10316295962,Bongseb,settlement,85.24553,28.56136,1823.7,low
+10536865309,Stupa guesthouse,lodge / hotel,85.36094,28.14367,559.9,low
+10537141993,Yangchu,settlement,85.35915,28.44426,1662.9,low
+10555692906,Hile Bhitta,settlement,85.24327,27.81069,1391.5,low
+10555707433,Kakani Adventure Camp,lodge / hotel,85.2637,27.81862,1433.2,low
+10556710393,Hotel Mystika Kakani,lodge / hotel,85.25896,27.81503,1523.3,low
+10559755735,Shree Kakani Ganesh Lower Secondary School,school,85.2685,27.81407,1582.8,low
+10571998971,Shree Kakani Ganesh Lower Sec.,school,85.2681,27.81434,1582.8,low
+10574412010,New Tibet Eco Guesthouse,lodge / hotel,85.39827,28.16206,627.7,low
+10581906505,Superview Guesthouse,lodge / hotel,85.3146,28.20859,1732.0,low
+10581913405,Smile Homestay,lodge / hotel,85.36644,28.19928,640.1,low
+10595360665,Health Post,health facility,85.25428,27.7854,922.3,low
+10603458426,Salim Bhitta,settlement,85.18173,28.02356,186.7,low
+10603466952,Dhunge,settlement,85.2031,28.01424,855.8,low
+10603476241,Ghormu,settlement,85.2526,28.0135,1126.7,low
+10603486359,Parchyang,settlement,85.27362,28.01151,758.8,low
+10603537479,Naubisephat,settlement,85.18256,27.98469,29.2,low
+10603584476,Dharna bhadaure,settlement,85.20017,28.06642,530.3,low
+10603590046,Siruchet,settlement,85.19857,28.07144,632.0,low
+10603591893,Khalchet,settlement,85.23774,27.99958,973.3,low
+10603591972,Sarsyu,settlement,85.24816,28.00424,1075.3,low
+10712349307,Sanjivani Hospital,health facility,85.14605,27.89926,84.7,low
+10713463305,Hotel Nuwakot,lodge / hotel,85.16423,27.91468,433.3,low
+10727679305,Yangchyu Hotel and Lodge,lodge / hotel,85.33224,28.1084,1780.4,low
+10777141306,Swastika Hotel & Lodge,lodge / hotel,85.14622,27.90026,88.2,low
+10794813511,Chalangpati,settlement,85.37123,28.10009,1957.4,low
+10828987817,Shree Langtang Snow View Seccondary School,school,85.24016,27.8328,1344.4,low
+10833649292,Pajung,settlement,85.32756,28.18603,466.7,low
+10873181807,The Cliffside Resort,lodge / hotel,85.04439,27.75754,139.4,low
+10877471278,Jayantipur Ekata Tol,settlement,85.31221,27.76419,,not near a flood path
+10877471279,Bihani Chwok,settlement,85.31918,27.78795,,not near a flood path
+10885725496,Chhahare,settlement,85.23597,27.83243,1296.2,low
+10904983710,Lama Hotel,lodge / hotel,85.46217,28.05633,3211.2,low
+10904983712,Phedi Hotel,lodge / hotel,85.45751,28.05742,3274.9,low
+10904983722,Pangpra,settlement,85.44164,27.9829,1388.4,low
+10904983723,Botgaun village,settlement,85.41992,27.97174,1440.1,low
+10904983724,Nikleene village,settlement,85.42448,27.97532,1471.1,low
+10904983725,Namsagaun,settlement,85.44059,27.98802,1536.0,low
+10904983726,Chyandanda,settlement,85.4092,27.96853,1157.1,low
+10904983727,Ranibari village,settlement,85.42401,27.98023,1731.6,low
+10904983728,Lampate village,settlement,85.42184,27.98392,1991.4,low
+10904983729,Lemgung village,settlement,85.41761,27.97704,1744.1,low
+10904983730,Pangme village,settlement,85.41807,27.97474,1653.0,low
+10904983731,Heudung village,settlement,85.41351,27.97161,1426.5,low
+10904983733,Dhadinbari village,settlement,85.41203,27.97711,1387.5,low
+10904983734,Sangale danda village,settlement,85.40932,27.97829,1257.3,low
+10904983735,Tengche village,settlement,85.40841,27.97955,1272.6,low
+10904983736,Da gang village,settlement,85.40708,27.9761,1069.5,low
+10904983737,Malung village,settlement,85.40858,27.97711,1184.9,low
+10904983738,Katunje village,settlement,85.4082,27.97338,1174.6,low
+10904983739,Bisan village,settlement,85.40744,27.97047,1102.1,low
+10904983740,Dambiodar village,settlement,85.41628,27.96392,826.7,low
+10904983741,Negi village,settlement,85.42205,27.96464,870.8,low
+10904983742,Gyalmi village,settlement,85.43498,27.97304,1013.9,low
+10904983743,Seljung village,settlement,85.43128,27.97179,972.0,low
+10904983744,Kaule village,settlement,85.42555,27.97,1137.9,low
+10904983745,Chyamdong village,settlement,85.43516,27.98233,1355.1,low
+10904983746,Kigong village,settlement,85.43319,27.9785,1451.0,low
+10904983747,Hukel village,settlement,85.43227,27.99182,1565.2,low
+10904983748,Upra village,settlement,85.44696,27.98306,1208.0,low
+10904983749,Konggoau village,settlement,85.45192,27.98566,1301.5,low
+10904983750,Apenou village,settlement,85.44947,27.98505,1332.0,low
+10904983751,Ghyawar chaur,settlement,85.45253,27.99131,1494.6,low
+10904983752,Chetang village,settlement,85.46223,27.98976,1879.2,low
+10904983753,Polokharka village,settlement,85.45489,28.00219,1749.2,low
+10904983754,Indum village,settlement,85.45601,28.00524,1799.9,low
+10904983755,Kaseri village,settlement,85.46379,28.01883,1953.9,low
+10904983756,Talu village,settlement,85.45767,28.02407,2020.0,low
+10904983757,Yerpapani village,settlement,85.45065,28.01033,1768.1,low
+10904983758,Selolo village,settlement,85.45022,27.99797,1376.9,low
+10904983759,Pingtaba village,settlement,85.44893,27.99807,1433.4,low
+10904983760,Sisipu village,settlement,85.44685,27.99966,1556.8,low
+10904983761,Akhyu village,settlement,85.44637,27.99487,1460.7,low
+10904983762,Singaje village,settlement,85.4424,27.99261,1609.7,low
+10904983781,Navashiksha niketan aa vi,school,85.44014,27.98728,1545.1,low
+10904983784,Health post,health facility,85.44024,27.97649,1097.2,low
+10904983785,Red panda Baljyoti aa vi,school,85.42978,27.97941,1537.2,low
+10904983786,Suryamati aa vi,school,85.4216,27.96433,866.3,low
+10904983787,Janaki aa vi,school,85.4518,27.98975,1474.7,low
+10904983788,Mangaldevi aa vi,school,85.40747,27.97379,1135.4,low
+10904983789,Indreni aa vi,school,85.44646,28.00076,1563.1,low
+10904983790,Shree Ghyangphedi Secondary School,school,85.43995,27.97554,1056.4,low
+10923355998,Ekpakhe,settlement,85.26367,28.00258,573.9,low
+10923390428,Danuswara,settlement,85.26337,27.97302,419.2,low
+10923399838,Manduchet,settlement,85.26994,27.99895,582.6,low
+10923401248,Chyupar Khola,settlement,85.28696,28.02685,990.7,low
+10923402625,Kapthali,settlement,85.2605,27.99949,515.4,low
+10923406688,Thangsen Yubra,settlement,85.30378,28.00768,957.6,low
+10923410731,Ghichet,settlement,85.28716,28.00587,743.8,low
+10923411849,Badare,settlement,85.23699,27.98476,515.7,low
+10923413444,Komu,settlement,85.25378,28.00921,1074.3,low
+10923421509,Ghichet Ghattelung,settlement,85.28416,28.00303,627.4,low
+10935561438,Balkumari Health Post,health facility,85.39177,27.91129,823.1,low
+10950862705,Royal Himalaya & Lodge,lodge / hotel,85.33779,28.16341,7.2,HIGH
+10967378635,Kotbari Hotel & Resort,lodge / hotel,85.38976,27.9502,651.2,low
+10967378636,Dupcheshwor Hotel & Lodge,lodge / hotel,85.38988,27.94723,601.7,low
+10967378637,Dupche Himshikhar Hotel & Lodge,lodge / hotel,85.3916,27.94942,629.5,low
+10967378658,Shikharbesi Gaun Ghar Clinic,health facility,85.39561,27.96963,1227.0,low
+10967378661,Shikharbesi Health Post,health facility,85.39507,27.9617,879.4,low
+11021710184,Dandagaun,settlement,85.34132,27.79011,,not near a flood path
+11029553071,Tarebhir,settlement,85.39022,27.7775,,not near a flood path
+11029862945,Muhan Pokhari,settlement,85.36991,27.79091,,not near a flood path
+11176847055,Memorial Guest House,lodge / hotel,85.50739,28.21549,105.8,low
+11176847056,Resting Place Guest House,lodge / hotel,85.51269,28.21634,163.4,low
+11180873670,Sano Madad Sigi Rasp Memorial School,school,85.51221,28.21617,146.9,low
+11186154601,Sherpa Guest House & Restaurant,lodge / hotel,85.3977,28.15501,0.0,HIGH
+11186154602,Bamboo,settlement,85.39792,28.15502,0.0,HIGH
+11186154603,Tiwari,settlement,85.35642,28.15382,0.0,HIGH
+11186154604,Bhanjyang,settlement,85.3552,28.16862,781.8,low
+11186154605,Surka,settlement,85.36193,28.17107,977.8,low
+11186154606,Hotel Tibet Guest House,lodge / hotel,85.39787,28.15512,0.0,HIGH
+11186154607,Hotel Bamboo & Lodge,lodge / hotel,85.39817,28.15516,0.0,HIGH
+11186154608,Pairo,settlement,85.37808,28.15223,0.0,HIGH
+11188442102,Tsarting,settlement,85.48137,28.20998,121.1,low
+11259802237,Norling Homestay,lodge / hotel,85.36653,28.19915,640.1,low
+11292369185,Hemawateshwor Ved Vidhyashram (Gurukul),school,85.29497,27.91876,207.8,low
+11428758769,,lodge / hotel,85.39792,28.15543,0.0,HIGH
+11455002470,Banjungle adventure,lodge / hotel,85.27884,27.79209,1179.4,low
+11470833286,Bhulbhuli,settlement,84.91968,27.9027,,not near a flood path
+11470833287,Pauwa,settlement,84.90785,27.89357,,not near a flood path
+11470833288,Bimarechhap,settlement,84.9174,27.89675,,not near a flood path
+11470833289,Dhadkharka,settlement,84.92085,27.88933,,not near a flood path
+11470833290,Riyalthok,settlement,84.91629,27.88563,,not near a flood path
+11470833291,Kerabari,settlement,84.93572,27.89654,,not near a flood path
+11470833292,Hilekharka,settlement,84.9324,27.89015,,not near a flood path
+11470833293,Ramche,settlement,84.97345,27.87389,395.7,low
+11470833294,Deurali,settlement,84.98576,27.87464,433.7,low
+11470833295,Phyakse,settlement,84.95778,27.87246,589.2,low
+11470833296,Jalkini,settlement,84.93797,27.85327,671.2,low
+11470833297,Bhorle,settlement,84.95009,27.85465,657.9,low
+11470833298,Syaldadagau,settlement,84.96393,27.86702,560.1,low
+11470833300,Paharechhap,settlement,84.97768,27.86444,336.2,low
+11470833301,Devithan,settlement,84.98056,27.86183,350.1,low
+11470833302,Gairigau,settlement,84.98642,27.85961,321.9,low
+11470833366,Pateni,settlement,84.95623,27.88236,799.9,low
+11470888785,Jamune,settlement,84.98509,27.8839,562.5,low
+11470888962,Kaphalswari,settlement,84.98383,27.90191,792.5,low
+11470888963,Dhusani,settlement,84.98607,27.89487,655.3,low
+11470888964,Saunepani,settlement,84.97488,27.8957,955.6,low
+11470888965,Gairibasa,settlement,84.97071,27.89083,712.6,low
+11470888966,Dadabasa,settlement,84.97895,27.8892,746.4,low
+11763991269,Hotel Everest View Point,lodge / hotel,85.45218,27.83691,1590.3,low
+11763991669,Tamang Plaza Agro Resort,lodge / hotel,85.14461,27.90372,80.5,low
+11765507564,MaheshDovan,settlement,84.98004,27.80105,8.4,HIGH
+11774999870,Hotel Lhasa,lodge / hotel,85.3367,28.1619,10.3,MODERATE
+11777326270,Village View Hotel & Lodge,lodge / hotel,85.50689,28.21567,118.3,low
+11786700169,Hotel River View,lodge / hotel,85.33831,28.1638,14.2,MODERATE
+11786700170,Yala Peak Guest House & Restaurant,lodge / hotel,85.33817,28.16371,14.2,MODERATE
+11798900769,Magar Hotel and Lodge,lodge / hotel,85.18509,27.97068,19.0,MODERATE
+11818575069,Tibet View Guesthouse,lodge / hotel,85.31533,28.20791,1714.0,low
+11818575169,Yiga Guest House,lodge / hotel,85.29892,28.21991,1122.0,low
+11818575269,Pador Peak Guesthouse,lodge / hotel,85.26826,28.16158,838.2,low
+11832171070,Hotel Lemon,lodge / hotel,85.35605,28.15407,0.0,HIGH
+11851321085,Tibet Guest House,lodge / hotel,85.56765,28.21232,75.3,low
+11909249970,Hotel Royal Inn,lodge / hotel,85.14114,27.89972,71.3,low
+12306449501,,lodge / hotel,85.34043,28.16464,0.0,HIGH
+12328185101,Syapru Besi,lodge / hotel,85.33737,28.16809,293.1,low
+12672838573,Hotel New Yalapeak,lodge / hotel,85.33659,28.1626,26.8,low
+12680814736,Woodlands,lodge / hotel,85.44351,28.18552,0.0,HIGH
+12690162074,Tashi Dele,lodge / hotel,85.36286,28.14321,464.4,low
+12690182863,Langtang view hotel & lodge,lodge / hotel,85.36045,28.14292,576.8,low
+12690193208,Mona Lisa,lodge / hotel,85.36052,28.14281,576.8,low
+12690631596,Evening view,lodge / hotel,85.36019,28.14227,588.0,low
+12690637436,Nepal view hotel & lodge,lodge / hotel,85.35985,28.14184,587.9,low
+12692487634,Little Buddha,lodge / hotel,85.33931,28.11065,2021.8,low
+12695569589,Sunset Viewpoint Cottage,lodge / hotel,85.34154,28.11068,2047.9,low
+12698146042,Peaceful lake,lodge / hotel,85.40981,28.08404,3155.5,low
+12703915887,Himalayan Inn,lodge / hotel,85.48688,27.92693,2021.1,low
+12703951108,Aana yangri,lodge / hotel,85.48612,27.92822,2016.8,low
+12703999084,Green hill view,lodge / hotel,85.47618,27.89376,1802.1,low
+12706195443,New Gosainkunda Lodge & Restaurant,lodge / hotel,85.47944,27.90269,1674.5,low
+12728438301,Sunset Lodge,lodge / hotel,85.49715,28.21543,161.0,low
+12768597901,Hotel Old Namaste,lodge / hotel,85.33662,28.16166,30.6,low
+12952350367,Nainub,settlement,85.33831,28.41135,1533.7,low
+12956328710,Qusumdo,settlement,85.55888,28.31275,1594.0,low
+12956351767,帮锦,settlement,85.5213,28.33104,1171.7,low
+12956735547,Goba,settlement,85.45657,28.36552,363.6,low
+12985865026,本波,settlement,85.46393,28.33691,334.9,low
+12985865027,嘎隆,settlement,85.46225,28.34138,549.2,low
+12985865028,林底奶搞,settlement,85.45377,28.33758,274.3,low
+12985865029,得订,settlement,85.48178,28.33401,540.4,low
+12985865030,热匈,settlement,85.49172,28.33728,825.1,low
+12985865031,郭巴怒康,settlement,85.50353,28.3419,860.8,low
+13191968470,扬让,settlement,85.18201,28.36182,2894.4,low
+13191968471,桑青,settlement,85.22757,28.3278,2486.5,low
+13191977838,顶素尔普,settlement,85.74519,28.40034,,not near a flood path
+13191977839,达索普,settlement,85.76354,28.36754,,not near a flood path
+13235260360,Khaniyabash,settlement,85.00448,28.04291,,not near a flood path
+13235260362,Netrawati Dabjong,settlement,84.99614,27.98077,,not near a flood path
+13235260366,Thakre,settlement,85.06868,27.75013,,not near a flood path
+13235536932,Gangajamuna,settlement,84.92115,28.06323,,not near a flood path
+13242877439,Naukunda,settlement,85.27659,28.0108,826.8,low
+13242877440,Uttargaya,settlement,85.19517,28.01161,518.6,low
+13242877441,Kalika,settlement,85.21343,28.00594,1119.0,low
+13242877442,Aamachhodingmo,settlement,85.31309,28.17058,493.1,low
+13242877445,Gosaikunda,settlement,85.29852,28.11036,752.2,low
+13249206592,Chautara Sangachok Gadhi,settlement,85.71477,27.77514,,not near a flood path
+13250241288,Balefi,settlement,85.79924,27.7568,,not near a flood path
+13250241289,Jugal,settlement,85.7844,27.85415,,not near a flood path
+13250737784,Panchpokhari Thangpal,settlement,85.63234,27.90081,,not near a flood path
+13250737785,Helambu,settlement,85.55572,27.92837,,not near a flood path
+13250737786,Indrawati,settlement,85.623,27.81195,,not near a flood path
+13308251148,俊家嘎,settlement,85.38082,28.32211,1772.4,low
+13308251152,帮休尔,settlement,85.26286,28.30204,2888.0,low
+13308251153,基通,settlement,85.27118,28.31923,2193.4,low
+13308251154,卓当,settlement,85.35994,28.315,1173.4,low
+13308251155,巴新,settlement,85.43954,28.35049,404.3,low
+13308251156,巴学,settlement,85.46161,28.34904,841.4,low
+13308251157,吉布久,settlement,85.56151,28.31752,1765.7,low
+13308251158,帮堡启,settlement,85.44144,28.37005,317.1,low
+13308251159,皮热,settlement,85.46355,28.38865,707.1,low
+13369073585,Kispang,settlement,85.13777,28.00425,854.5,low
+13369073589,Myagang,settlement,85.06458,27.98592,1401.8,low
+13369073590,Shivapuri,settlement,85.3579,27.86513,443.2,low
+13369073591,Ducheshwar,settlement,85.38283,27.92206,444.0,low
+13369073592,Tadi,settlement,85.30894,27.92416,361.7,low
+13370197377,Suryagadhi,settlement,85.2289,27.95058,845.1,low
+13370197379,Likhu,settlement,85.24251,27.88832,115.8,low
+13370197380,Panchakanya,settlement,85.31431,27.88903,1027.3,low
+13370197381,Kakani,settlement,85.23979,27.83246,1355.9,low
+13370197382,Belkotgadhi,settlement,85.13254,27.83917,784.9,low
+13377662201,Himalayan Guest House,lodge / hotel,85.31429,28.20853,1738.2,low
+13421308356,Konzer (2280 m),settlement,84.97103,28.47359,,not near a flood path
+13597696101,Moonlight guest house,lodge / hotel,85.56729,28.21195,72.3,low
+13798689337,Salê,settlement,85.44661,28.37286,147.9,low
+83925822,,bridge,85.55724,28.21015,16.2,MODERATE
+83925825,,bridge,85.36942,28.15088,5.1,HIGH
+83925833,,bridge,85.40835,28.15529,0.0,HIGH
+83925838,,bridge,85.34373,28.1635,0.0,HIGH
+83925870,,bridge,85.34273,28.16587,0.0,HIGH
+84566285,,bridge,85.33252,28.15739,0.0,HIGH
+84792447,,bridge,85.39904,28.15527,0.0,HIGH
+119684536,झोलुङ्गे पुल,bridge,85.31829,28.09822,687.6,low
+121204108,,bridge,85.35775,28.15287,0.0,HIGH
+140332461,Prithvi Highway,bridge,84.96832,27.80675,8.3,HIGH
+140332468,Prithvi Highway,bridge,84.99434,27.79744,23.9,MODERATE
+140332488,Pokhare khola,bridge,84.91674,27.79989,10.2,MODERATE
+140332496,Belkhu Khola Bridge,bridge,84.9511,27.81343,6.0,HIGH
+168199206,devighat-Tadi bridge,bridge,85.10914,27.8586,0.5,HIGH
+175444703,Shree Chanda Devi Primary and Secondary School,school,85.181,27.86212,441.7,low
+176426598,Ram Janaki Primary School,school,85.19041,27.85329,777.8,low
+176427532,Shree Shakti Primary and High Secondary School,school,85.19448,27.8677,533.1,low
+204023040,"Shree Mahakali Higher Secondary School / College , Simle Phat Dhading",school,85.0434,27.75346,191.0,low
+204851673,Sumchho Top Lodge (3642m),lodge / hotel,85.49368,28.01421,3178.9,low
+209012420,,bridge,85.01616,27.80995,5.1,HIGH
+209012932,,bridge,85.00097,27.80025,14.3,MODERATE
+209014516,,bridge,85.02729,27.84814,0.0,HIGH
+225285455,Nagarjun Thula Gaun Higher Secondary School,school,85.27203,27.76883,1087.4,low
+225287432,Mahadevsthan Primary School,school,85.25951,27.77529,913.4,low
+225746344,Pasang Lhamu Highway-Tadi bridge,bridge,85.13491,27.86013,14.0,MODERATE
+235982823,,bridge,85.07172,27.85397,0.0,HIGH
+237590767,trishuli bridge,bridge,85.14943,27.92189,0.0,HIGH
+240340105,Rasuwa Higher Secondary School,school,85.29814,28.11239,703.9,low
+245248450,,bridge,85.3531,28.20032,13.0,MODERATE
+245248451,Gyêpug Suspension Bridge,bridge,85.32817,28.37693,957.1,low
+246148826,Sri Bhimsen Ma. Vi,school,85.14788,27.89409,97.2,low
+246150933,Niranjana Higher Secondary School,school,85.14724,27.8513,563.9,low
+246153293,Shree Bhairum Higher Secondary School,school,85.13964,27.92304,72.1,low
+246153605,Shree Saraswati Ma. Vi.,school,85.10159,27.98959,858.2,low
+246153777,Krishna Higher Secondary School,school,85.01382,27.86385,487.8,low
+246154350,Chandi Secondary School,school,85.04526,27.86974,515.1,low
+246155375,Pragatishil Higher Secondary School,school,85.0952,27.88618,373.3,low
+246173480,Pasang Lhamu Highway,bridge,85.19134,27.83204,812.5,low
+246173481,Pasang Lhamu Highway,bridge,85.31203,28.10736,569.1,low
+246264530,Danradevi Higher secondary School,school,85.34423,27.92213,320.1,low
+246265209,Shree Udaya Jalpadevi Ma V,school,85.32956,27.91381,644.1,low
+246265558,Kundala Higher Secondary School,school,85.3372,27.86229,326.8,low
+246273190,Nepal National Secondary school,school,85.26528,28.16263,839.2,low
+246273619,Goshainkuda Secondary school,school,85.24904,28.00477,1070.2,low
+246273879,Setidevi Higher Secondary School,school,85.22832,27.98235,528.9,low
+248646100,,bridge,85.35959,28.23444,0.0,HIGH
+248646102,,bridge,85.37605,28.26606,18.4,MODERATE
+248657724,Kaukeshwori Secondary School,school,85.42008,27.91648,669.3,low
+248662685,Bhumedevi Secondary School,school,85.17354,28.02524,567.1,low
+248664068,Shree Bhairam Ma Vi,school,85.14641,27.95839,571.9,low
+248664802,Kamarudevi Higher Secondary School,school,85.0611,27.83658,613.0,low
+249485773,Mundu Home Stay,lodge / hotel,85.5205,28.21581,59.0,low
+249485804,,bridge,85.56151,28.20814,0.0,HIGH
+258144119,Parwatikunda Secondary School,school,85.31348,28.16808,598.5,low
+258863038,Setibhumi Secondary School,school,85.21987,28.03939,1245.3,low
+258871200,Tribhuwan Trishuli Higher School,school,85.14997,27.92374,20.8,MODERATE
+260127795,Boys Hostel,lodge / hotel,85.15,27.92556,17.3,MODERATE
+264961792,Hotel Potala,lodge / hotel,85.4768,28.20871,89.8,low
+277793956,Snow Leopard Hotel & Lodge,lodge / hotel,85.56749,28.21204,72.3,low
+278201422,Shri Sahid J P Jang Shah Sanskrit Ma V,school,85.11321,27.86358,22.2,MODERATE
+281810148,Tupche Aama ko pool,bridge,85.17344,27.96397,0.0,HIGH
+284551633,,bridge,85.44796,28.37995,0.0,HIGH
+298744773,,bridge,85.185,27.99549,0.0,HIGH
+302554531,Suspension Bridge,bridge,85.02146,27.83161,0.0,HIGH
+302710112,,bridge,85.01318,27.80967,0.0,HIGH
+302711992,,bridge,84.99083,27.8037,0.0,HIGH
+302728292,,bridge,85.00128,27.80195,0.0,HIGH
+302755357,Suspension Bridge,bridge,85.02273,27.83554,0.0,HIGH
+302758285,,bridge,85.04288,27.85644,0.0,HIGH
+303036276,,bridge,85.13639,27.89232,0.0,HIGH
+303036281,,bridge,85.1081,27.86052,0.0,HIGH
+303036282,,bridge,85.08683,27.85657,0.0,HIGH
+303036286,,bridge,85.05794,27.85791,0.0,HIGH
+303977029,Pushpalal Highway,bridge,85.31886,27.85925,238.5,low
+313836389,Budune Bridge,bridge,85.31189,27.91839,210.8,low
+317948510,Somdang Guest House,lodge / hotel,85.19891,28.1898,2345.7,low
+327399108,Kharanitar-Satbishe Road,bridge,85.34424,27.92388,325.5,low
+340427225,Trishuli Highway,bridge,85.24817,27.77981,739.2,low
+340465627,,bridge,85.19399,28.04107,3.3,HIGH
+340465628,,bridge,85.20631,28.053,0.0,HIGH
+340474167,,bridge,85.18359,28.009,0.0,HIGH
+340476882,,bridge,85.17557,27.98287,14.0,MODERATE
+340503483,,bridge,85.16414,27.95518,10.0,MODERATE
+340503487,,bridge,85.16387,27.94871,7.0,HIGH
+340571803,Kharanitar-Satbishe Road,bridge,85.30466,27.9274,246.8,low
+340581850,Trishuli River Old Bridge,bridge,85.1386,27.90942,0.0,HIGH
+340702324,Kakani Brighter School,school,85.24566,27.81764,1351.4,low
+340729961,Pushpalal Highway,bridge,85.28476,27.86632,170.5,low
+340749937,Hotel Green View and Lodge,lodge / hotel,85.48505,27.97196,2857.8,low
+340856784,Keurintar Hanging Bridge,bridge,84.96185,27.81652,0.0,HIGH
+341049679,,bridge,85.18452,27.97248,0.0,HIGH
+341049859,Shree Chandeswori Uchha Ma.Vi.,school,85.16857,27.96438,24.7,MODERATE
+341110683,Shree Sundaradevi Pra V,school,85.34771,27.90354,1056.3,low
+341144462,Shree Sundaridevi Pra.Vi,school,85.30857,27.95857,645.6,low
+341170660,,bridge,85.16377,27.9557,0.0,HIGH
+341174340,,bridge,85.16356,27.95631,0.0,HIGH
+341222379,,bridge,85.52251,28.21341,0.0,HIGH
+341274193,Ghatta Khola,lodge / hotel,85.31967,28.09783,700.6,low
+341342763,Kumveswor Secondary School,school,85.31424,27.84773,607.9,low
+341342772,Shree Bachhala Ma.V,school,85.31412,27.87386,630.2,low
+341375565,,bridge,84.90413,27.8072,0.0,HIGH
+341375566,,bridge,84.94101,27.80714,0.0,HIGH
+341439784,Shri Rana Bhuwaneswari Uccha Madhyamik Prabidhik Bidyalaya,school,85.10772,27.86234,22.7,MODERATE
+341442325,Shri Chhetrapal Lower Secondary School,school,85.09503,27.86339,18.1,MODERATE
+341444140,Chandra Jyoti Secondary School,school,85.12135,27.86817,63.6,low
+341446031,Hotel Satkar,lodge / hotel,85.1439,27.91124,80.2,low
+341461646,Falaakhu River Bridge,bridge,85.1858,27.97412,10.7,MODERATE
+341557606,,bridge,85.3422,28.1816,0.0,HIGH
+341557608,,bridge,85.34352,28.18258,0.0,HIGH
+341573395,,bridge,85.21487,28.07695,0.0,HIGH
+341587490,,bridge,85.17032,27.96345,0.0,HIGH
+341595542,Kat Resort Pvt. Ltd,lodge / hotel,85.24484,27.81823,1359.5,low
+341616071,Hotel Recreation,lodge / hotel,85.27457,27.80565,1301.9,low
+341652002,Shree Salme Ma Vi,school,85.08767,28.01834,997.4,low
+341654843,,bridge,85.15016,27.92771,0.0,HIGH
+341660415,Gosaikunda Hotel,lodge / hotel,85.4841,27.93084,2001.3,low
+341660416,Langtang Lirung View,lodge / hotel,85.48436,27.93085,2010.5,low
+341660417,Kutumsang Health Centre,health facility,85.4861,27.92764,2001.4,low
+341705735,,bridge,85.18138,27.97903,0.0,HIGH
+341766306,Pasang Lhamu Highway,bridge,85.0568,27.85386,20.5,MODERATE
+341768633,Pasang Lhamu Highway,bridge,85.08113,27.85449,9.0,HIGH
+341851338,Khatri Dai ko hotel,lodge / hotel,85.26616,27.7832,942.7,low
+341858953,फड्के,bridge,85.30119,27.91743,188.6,low
+341861047,Shree Krishna Pra Vi,school,85.21802,27.90426,95.8,low
+341889629,,bridge,85.16143,27.94832,7.4,HIGH
+341957685,Shree Brahmanyani Lower Secondary School,school,85.22444,27.85453,718.9,low
+341978575,Ganesh Himal Trail,bridge,85.19844,28.18928,2348.1,low
+342039410,Out of order,bridge,85.35424,28.21065,0.0,HIGH
+342059425,,bridge,85.46211,28.4775,0.0,HIGH
+342067137,,bridge,85.44263,28.43921,0.0,HIGH
+342070105,,bridge,85.44296,28.42983,0.0,HIGH
+342147151,Suspension Bridge,bridge,85.15826,27.93936,0.0,HIGH
+342148060,Pushpalal Highway,bridge,85.2076,27.89829,72.0,low
+342216108,Himalayan New Lodge & Restaurant,lodge / hotel,85.47923,27.90261,1674.5,low
+342320930,,bridge,85.11583,27.87085,0.5,HIGH
+342320931,,bridge,85.11619,27.87047,0.0,HIGH
+342320932,,bridge,85.11671,27.86992,4.7,HIGH
+342369531,Pushpalal Highway,bridge,85.26665,27.87458,136.8,low
+342372009,Prithvi Highway,bridge,84.98359,27.80087,10.1,MODERATE
+342459209,Langtang Lirung View,lodge / hotel,85.49177,28.0128,3172.2,low
+342634651,Shree Lingling Pra Vi,school,85.35891,28.21469,247.4,low
+343303369,,bridge,85.17979,27.98184,0.0,HIGH
+343553908,,bridge,85.15841,27.94441,19.2,MODERATE
+343553910,,bridge,85.15859,27.94426,19.2,MODERATE
+344134853,,bridge,85.31769,28.14741,0.0,HIGH
+344160418,Pasang Lhamu Highway,bridge,85.22869,28.05547,1189.1,low
+345313942,Pasang Lhamu Highway,bridge,85.18483,27.97042,17.4,MODERATE
+345644252,Shree Chandrajyoti Pra Vi,school,85.15146,27.99161,216.6,low
+355674068,Shree ChiuriBhanjyang primary School,school,85.01287,27.83274,22.8,MODERATE
+379104231,Pasang Lhamu Highway,bridge,85.15489,27.93085,27.8,low
+400000901,Pasang Lhamu Highway,bridge,85.06669,27.85308,16.9,MODERATE
+400418379,Shree Aiselubhume Uccha Ma Vi,school,85.14064,28.00818,1004.1,low
+400418483,Shree Aiselu Bhumi Secondary School,school,85.14131,28.00803,1001.4,low
+414459447,Chowadi Higher Secondary School,school,85.14185,27.87919,90.7,low
+425717732,Shree Sundhara Pra Vi,school,85.30892,27.86026,274.0,low
+443154112,Green Garden Boarding School,school,85.20423,27.99485,920.6,low
+448801018,Dharmadwar Primary School,school,84.96313,27.83668,690.5,low
+448804361,Shree Janakalyan Higher Secondary School,school,84.96082,27.81096,51.2,low
+448813338,Shree Rakta Bachchhala Ni Ma Vi,school,84.96739,27.81302,20.5,MODERATE
+466631627,aanpraha bridge,bridge,85.29595,27.91734,171.9,low
+474659401,Friendship view top Guesthouse,lodge / hotel,85.36059,28.17526,899.4,low
+503155978,Shree Mahakali Ma V,school,84.91133,27.80744,57.2,low
+503156073,Shree Bachala Paropakar Bal Bikash Kendra,school,84.91189,27.81315,153.5,low
+503165592,Sri Kalika Ni. Ma Vi,school,85.24828,27.96347,500.4,low
+503169388,Shree Maha Laxmi Ni Ma V,school,85.24508,27.76707,947.9,low
+503172483,Shree Janasewa Ni Ma V,school,85.03316,27.79246,784.1,low
+503173830,Shree Thungi Ni Ma V,school,85.22031,27.75235,1011.1,low
+503174319,Shree Mahakali Kisan Ma V,school,85.22067,27.76518,889.9,low
+503328322,Shree Prakash Ma Vi,school,84.99519,27.91355,1095.0,low
+503328817,Shree Mahendrodaya Ni Ma Vi,school,84.97945,27.8892,736.1,low
+503330237,Shree Suntar Pra V,school,85.00579,27.81824,413.6,low
+503331715,Shree Panchakanya Pra V,school,84.93221,27.82938,404.2,low
+503527875,Shree Mahendrodaya kalika Ma Vi,school,84.98113,27.85334,348.6,low
+503529862,Shree Manakamana Devi Ni Ma Vi,school,84.98202,27.8775,482.4,low
+503534896,Shree Barahi Pra Vi,school,85.00373,27.80549,38.3,low
+503534980,Shri Kali Devi Pra Vi,school,84.97662,27.80438,87.7,low
+503723726,Shree Panchakanya Pra V,school,84.95764,27.799,361.4,low
+503726270,Shree Bageshwori Pra V,school,84.98646,27.7924,309.8,low
+503727461,Shree Bageshwori Pra V,school,84.99193,27.77354,809.2,low
+503727992,Shree Balkumari Ni Ma V,school,85.00619,27.78713,207.5,low
+503739325,Shri Amanta Devi Ma Vi,school,84.9874,27.75219,791.4,low
+503749641,Shree Santaneswor Pra Vi,school,84.93402,27.79332,220.1,low
+503927631,Shree Janachcetana Pra V,school,84.9243,27.782,335.1,low
+503954323,Shree Bageswori Secondary School,school,84.9873,27.80123,13.5,MODERATE
+507215758,Shree Nawa Jeevan Pra Vi,school,85.30372,28.01479,1311.9,low
+507217248,Shree Ghangvar Pra Vi,school,85.31342,28.00947,1397.0,low
+507225588,Shree kalika Pra. Vi.,school,85.264,27.97236,448.4,low
+507227695,Shree Gyanjyoti Pra Vi,school,85.28416,28.21022,838.4,low
+507229985,Shree Rasuwa Ucha Ma V,school,85.29906,28.11091,731.2,low
+507254682,Shree Nawa Vijayee Mahendra Ma.V,school,85.19446,28.01258,533.2,low
+507260502,Shree Bhimsen Lower Secondary School,school,85.31604,28.13143,527.0,low
+507265088,Shree Nepal Rastriya Ni Ma Vi,school,85.33538,28.20991,911.5,low
+507267874,Shree Nepal Rastriya Pra Vi,school,85.35763,28.17321,807.3,low
+507279323,Shree Narayansthan Ni Ma Vi,school,85.21364,28.00563,1131.3,low
+507289842,Shree Bachala Devi Ni Ma Vi,school,85.2023,27.98374,456.6,low
+507472570,Shree Shyamey Wangphel Uchha Ma. VI.,school,85.33933,28.16498,24.9,MODERATE
+512443459,Kangesowra Pra Vi,school,85.315,27.97972,1502.3,low
+512443462,Sundara Ni Ma Vi,school,85.32402,27.9681,1067.2,low
+512449696,Mangaleshwori Pra Vi,school,85.34292,27.96906,1169.1,low
+512456284,Chelaune Pra vi,school,85.3499,27.94638,1040.5,low
+512466420,Shree Kiran Pra.Vi.,school,85.34215,27.92617,434.2,low
+512467126,Sri Gufa Devi Pra Vi,school,85.25472,27.96021,508.1,low
+512467327,Sri Binayak Ma. VI.,school,85.20563,27.93442,564.4,low
+512482390,Shri Bidhyoprajan Pra Vi,school,85.08235,27.96962,821.2,low
+512483067,Shree Bhumedevi Pra.Vi.,school,85.13142,27.95589,585.0,low
+512483068,Shree Deurali Ma Vi,school,85.08826,27.9752,1052.2,low
+512486634,Shree Ratna Ma. V,school,85.14074,27.97408,700.9,low
+512486860,Shree Sacherta Pra Vi,school,85.16144,27.97649,485.4,low
+512487645,Shree Janasakti Prathamik Vidhyalaya,school,85.15292,27.9571,340.7,low
+512492258,Shree Bagh Bhairab Ni.Ma.Vi.,school,85.06275,27.98448,1328.6,low
+512492259,Shree Ratandeu Pra Vi,school,85.20871,27.90855,98.5,low
+512492260,Shree Shivalaya Pra Vi,school,85.20966,27.92002,292.9,low
+512498391,Sri BP Smriti Pra Vi,school,85.23371,27.94771,738.6,low
+512498396,Shree Bhume Devi Uchha Ma Vi,school,85.10779,27.97029,962.0,low
+512498634,Shree Narayan Devi Higher Secondary School,school,85.18902,27.90459,69.3,low
+512499069,Sri Vidhya Niketan Pra Vi,school,85.18017,27.91994,472.7,low
+512505414,Shri Chhetrapal Uccha Ma V,school,85.2412,27.90429,125.6,low
+512505415,Shree Ganesh Uccha Ma V,school,85.24972,27.92239,180.9,low
+512505429,Ganesh Ma V,school,85.26248,27.92113,449.0,low
+512505441,Shree Bagiswori Higher Secondary School,school,85.229,27.95021,824.3,low
+512505444,Sri Mahalaxmi Pra Vi,school,85.19247,27.92645,381.2,low
+512515143,Rastriya U M V,school,85.28464,27.88962,683.6,low
+512722532,Kalika Ma V,school,85.29487,27.89953,754.7,low
+512722861,Shree Singhadevi Pra V,school,85.30848,27.90625,504.5,low
+512723238,Shree Panchakanya Ma V,school,85.32767,27.88943,991.2,low
+512723239,Devaki Dharam Ni Ma V,school,85.3232,27.89521,737.8,low
+512724627,Shree Bhumesthan Pra V,school,85.35208,27.89272,1340.3,low
+512724628,Shree Saptakanya Pra V,school,85.33461,27.88482,1104.7,low
+512726231,Shree Gangadevi Pra V,school,85.37696,27.92939,834.9,low
+512726233,Shree Mangaladevi Ma V,school,85.35669,27.91122,740.2,low
+512727319,Rukmani U M V,school,85.38173,27.92213,451.2,low
+512727322,Dhandakharka Pra V,school,85.38004,27.94336,983.4,low
+512727678,Shree Kalyan Uccha Ma V,school,85.36925,27.92013,392.9,low
+512728100,Shri Om Shiva Shankar Pra V,school,85.40635,27.89706,1199.9,low
+512728101,Kamal Manik Ni Ma V,school,85.40634,27.9045,1073.8,low
+512728102,Kuljyoti Pra V,school,85.3906,27.88961,1343.9,low
+512728103,Shri Balkalyan Pra V,school,85.38297,27.90706,1120.9,low
+512736844,Shree Panchkanya Ni Ma V,school,85.36387,27.93857,1143.0,low
+512738081,Shree Shikharbesi Pra Vi,school,85.39632,27.9673,1165.0,low
+512738086,Sundaradevi Lower Secondary School,school,85.35217,27.93226,625.8,low
+512793435,Shree Nawasanjiwani Ma V,school,85.29248,27.9103,262.0,low
+512793436,Shree Balkanya Pra V,school,85.27086,27.9167,147.2,low
+512793437,Shree Jagrit Ni Ma V,school,85.27293,27.92648,581.4,low
+513514553,Shree Kapileshwor Pra V,school,85.28011,27.90114,445.3,low
+513517897,Bhumesthan Pra Vi,school,85.41221,27.97024,1319.4,low
+513528046,Shree Shivalaya Pra V,school,85.25265,27.93045,298.7,low
+513533984,Shree Kalika Ni Ma Vi,school,85.16272,28.01792,741.2,low
+516955196,Shree Jaya Buddha Manetar Pra Vi,school,85.17316,27.9997,554.7,low
+516956520,Shree Ganesh Pra Vi,school,85.14911,28.00918,1077.6,low
+516956521,Shree Mahadev Pra Vi,school,85.14529,28.01218,1222.1,low
+516956522,Shree Simrangchaur Ni Ma Vi,school,85.14973,28.01441,1154.5,low
+516965719,Shree Bhawani Secondary School,school,85.25804,27.78494,913.5,low
+516977217,Shree Manakamana Pra Vi,school,85.12239,28.00198,665.8,low
+516978886,Shree Mahalaxmi Primary School,school,85.25296,27.77953,780.5,low
+516995503,Shri Jalju Khola Ma Vi,school,85.10619,28.02756,1324.5,low
+516998502,Shree Ramchandra Ni Ma Vi,school,85.18456,27.97091,0.5,HIGH
+516999255,Shree Keraghari Pra Vi,school,85.19924,27.97127,404.0,low
+537899750,Shree Baldevi Pra V,school,85.05977,27.89072,559.4,low
+553564863,Swasthya Chauki,health facility,85.25426,27.78551,922.3,low
+554393458,kolphukhola bridge,bridge,85.24985,27.78477,769.3,low
+639113707,shree satyawati higher secondary school,school,84.9402,27.80875,41.2,low
+642335046,DAV Bridge,bridge,85.44726,28.18983,0.0,HIGH
+642335048,Langtang Trek Trail,bridge,85.45818,28.19924,0.0,HIGH
+648551580,,bridge,85.44867,28.38117,8.5,HIGH
+654468041,中心路大桥,bridge,85.32307,28.39576,968.4,low
+784422172,,bridge,85.35441,28.20919,0.0,HIGH
+787451283,Rasuwa District Hospital,health facility,85.29669,28.11001,798.9,low
+846888396,Hotel Morning View,lodge / hotel,85.38148,28.09192,2325.1,low
+846888397,Hotel Morning View,lodge / hotel,85.38132,28.09193,2325.1,low
+846888399,Hotel Mount Rest View,lodge / hotel,85.38002,28.0925,2287.9,low
+846908755,Hotel Namaste,lodge / hotel,85.41015,28.08389,3140.3,low
+846908756,Hotel Tibet,lodge / hotel,85.40981,28.08384,3147.5,low
+847869393,Holiday Homestay,lodge / hotel,85.3586,28.21151,199.7,low
+886704211,,bridge,85.34354,28.18231,0.0,HIGH
+886713927,Sunrise Lodge,lodge / hotel,85.47624,27.88998,1824.9,low
+891121706,Kharanitar-Satbishe Road,bridge,85.39167,27.95464,707.1,low
+891166380,Naya Pul Bridge,bridge,85.26848,27.91337,131.0,low
+904894048,,bridge,85.37161,28.2852,12.0,MODERATE
+904894050,,bridge,85.36956,28.28606,16.1,MODERATE
+912360483,,bridge,85.20627,28.06524,0.0,HIGH
+936108832,Pangsang Lodge,lodge / hotel,85.17208,28.16265,2914.8,low
+937405880,,bridge,85.36428,28.25201,0.0,HIGH
+970816073,吉隆镇完全小学,school,85.3266,28.39261,983.6,low
+995486403,,bridge,85.14971,27.92749,0.0,HIGH
+1017959928,,bridge,85.33998,28.16423,0.0,HIGH
+1020767766,Kharanitar-Satbishe Road,bridge,85.37249,27.92304,426.5,low
+1020776324,Kharanitar-Satbishe Road,bridge,85.32783,27.92541,278.4,low
+1020797715,Dupcheshwar Road,bridge,85.20984,27.90099,73.5,low
+1033190356,,bridge,85.35835,28.23985,0.0,HIGH
+1067941776,saughat medical,health facility,85.12433,27.75021,712.0,low
+1096865403,Baireni Hospital,health facility,84.98787,27.80118,13.5,MODERATE
+1125447508,Kolpu Khola Bridge,bridge,85.19069,27.76962,497.1,low
+1128370677,Dupcheshwar Road,bridge,85.24899,27.91058,114.9,low
+1148396108,Shree Bhawani Seccondary School,school,85.23858,27.83272,1340.4,low
+1201490738,Hotel Tibet Mountain View,lodge / hotel,85.3708,28.10014,1973.6,low
+1201490740,Langtang Lirung View,lodge / hotel,85.37092,28.10023,1965.9,low
+1216197883,Trishuli Highway,bridge,85.27273,27.78723,968.9,low
+1217992117,Hotel Green View and Lodge,lodge / hotel,85.48478,27.97196,2857.8,low
+1218958043,Sahare Jholunge Pul,bridge,85.28505,27.91778,148.5,low
+1219434228,Trishuli River Bridge,bridge,85.13861,27.90948,0.0,HIGH
+1238275511,Dorkhu Khola Bridge,bridge,85.29984,27.91987,201.6,low
+1266664498,,bridge,84.99046,27.80426,0.0,HIGH
+1378017630,,bridge,84.92439,27.7977,0.0,HIGH
+1408714158,,bridge,84.9445,27.81173,0.0,HIGH
+1408714159,,bridge,84.95499,27.81667,0.0,HIGH
+1408714160,,bridge,84.96489,27.81093,0.0,HIGH
+1408714161,,bridge,84.96959,27.8073,0.0,HIGH
+1408714165,,bridge,84.97506,27.80144,0.0,HIGH
+1408714166,Prithvi Highway,bridge,85.01379,27.78073,119.2,low
+1408714170,Prithvi Highway,bridge,85.02469,27.77723,80.5,low
+1408808862,Pushpalal Highway,bridge,85.32662,27.86206,261.5,low
+1422414758,,bridge,85.35819,28.24073,0.0,HIGH
+1422422619,,bridge,85.36536,28.25573,0.0,HIGH
+1432603259,,bridge,84.96509,27.81183,0.0,HIGH
+1443180803,,bridge,85.37804,28.27871,0.0,HIGH
+1463147997,,bridge,85.14796,27.92122,0.0,HIGH
+1484953717,,bridge,84.90201,27.80665,0.0,HIGH
+1485331752,Pokhare khola,bridge,84.91679,27.79999,10.2,MODERATE
+1493017039,,bridge,85.02217,27.83259,0.0,HIGH
+1509505313,,bridge,85.4483,28.40026,0.0,HIGH

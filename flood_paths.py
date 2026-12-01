@@ -106,6 +106,10 @@ if __name__ == "__main__":
     profile.update(dtype="uint8", nodata=0, compress="lzw")
     with rasterio.open("flood_zones.tif", "w", **profile) as dst:
         dst.write(zones, 1)
+    # Also save the HAND heights themselves (used by exposure.py)
+    profile.update(dtype="float32", nodata=-1)
+    with rasterio.open("hand.tif", "w", **profile) as dst:
+        dst.write(np.nan_to_num(hand, nan=-1).astype("float32"), 1)
 
     # Check each place. Its coordinates are approximate, so we take the LOWEST
     # point within ~150 m around it (the part of the village nearest the river).
@@ -140,4 +144,4 @@ if __name__ == "__main__":
     ax.set_ylabel("Latitude")
     plt.tight_layout()
     plt.savefig("rasuwa_flood_zones.png", dpi=130)
-    print("\nSaved flood_zones.tif and rasuwa_flood_zones.png")
+    print("\nSaved flood_zones.tif, hand.tif and rasuwa_flood_zones.png")
