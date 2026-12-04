@@ -56,19 +56,21 @@ The satellite formula (NDWI) can't see a lake when it's frozen or covered in sno
 
 **Training data without hand-labelling.** A lake doesn't move between October and March, it only freezes. So for each lake and year, the outline from the clear autumn image is the correct answer for every winter image of the same lake. That gave 895 examples from 22 lakes.
 
-**A fair test.** Four lakes (Imja Tsho, Tsho Rolpa, Thulagi and Trishuli lake) were kept completely out of training, so the model can't just remember where lakes are.
+**A fair test.** I used 5-fold cross-validation grouped by lake: the 22 lakes were split into 5 groups, and each group was tested by a model trained only on the other 4. So every lake was tested by a model that had never seen it.
 
-**Results on those four unseen lakes** (IoU: overlap with the real outline, 1 = perfect):
+**Results** (IoU: overlap with the real outline, 1 = perfect):
 
-| Test images | NDWI | U-Net |
-|---|---|---|
-| Frozen or snow-covered, where NDWI fails (52) | 0.24 | **0.79** |
-| Winter, where NDWI works (84) | 0.96 | **0.98** |
-| Clear autumn (33) | 1.00 | 0.98 |
+| Images | NDWI | MNDWI (tuned) | Random Forest | U-Net |
+|---|---|---|---|---|
+| Frozen or snow-covered, where NDWI fails (392) | 0.25 | 0.42 | 0.25 | **0.72** |
+| Winter, where NDWI works (322) | 0.92 | 0.64 | 0.92 | **0.94** |
+| Clear autumn (181) | 1.00 | 0.61 | 0.99 | 0.97 |
 
-On the frozen images it improves on every test lake: Thulagi 0.12 → 0.94, Tsho Rolpa 0.14 → 0.91, Imja 0.23 → 0.86 and Trishuli lake 0.25 → 0.45.
+The U-Net wins on 21 of 22 lakes against NDWI and on all 22 against the Random Forest. The Random Forest gets the same inputs but looks at one pixel at a time, and it does no better than the formula. So the gain comes from seeing the lake's shape and surroundings, not just from using machine learning.
 
-Training notebook with all results: [`train_unet.ipynb`](train_unet.ipynb)
+![Per-lake results](assets/cross_validation_per_lake.png)
+
+**What this does and doesn't do.** The model finds a lake's outline and area when it's frozen. That keeps lake monitoring going all year, but it doesn't measure water volume, dam stability or outburst risk by itself.
 
 ## Limits
 
