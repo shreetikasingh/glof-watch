@@ -5,7 +5,7 @@ import base64
 import json
 from pathlib import Path
 
-import folium 
+import folium
 import pandas as pd
 import streamlit as st
 from streamlit_folium import st_folium
@@ -131,6 +131,16 @@ def load_ranking():
     return pd.read_csv(path) if path.exists() else None
 
 
+@st.cache_data
+def load_cross_validation():
+    """U-Net test results: with the Random Forest column if that has been run, else without."""
+    for name in ("all_folds_results_with_rf.csv", "all_folds_results.csv"):
+        path = RESULTS / name
+        if path.exists():
+            return pd.read_csv(path)
+    return None
+
+
 places = load_places()
 trails = load_json("exposed_trails.geojson")
 sources = load_json("sources.json")
@@ -143,8 +153,9 @@ st.title(T["title"])
 st.write(T["subtitle"])
 st.warning(T["disclaimer"])
 
-tab_map, tab_place, tab_advice, tab_lakes, tab_about = st.tabs(
-    ["🗺️ Map", "🔎 Check a place", "🧭 " + T["advice_title"], "🧊 Glacial lakes", "ℹ️ Method & limits"])
+tab_map, tab_place, tab_advice, tab_lakes, tab_ai, tab_about = st.tabs(
+    ["🗺️ Map", "🔎 Check a place", "🧭 " + T["advice_title"], "🧊 Glacial lakes",
+     "🤖 Frozen lakes (AI)", "ℹ️ Method & limits"])
 
 # ---------------------------------------------------------------- map
 with tab_map:
@@ -250,6 +261,57 @@ with tab_lakes:
                    "Lakes measured as growing are not automatically more dangerous: danger also depends on "
                    "the dam, slopes above the lake and what lies downstream.")
 
+# ---------------------------------------------------------------- frozen lakes (U-Net)
+with tab_ai:
+    st.subheader("Seeing glacial lakes through ice and snow")
+    st.write("The satellite water formula (NDWI) can't see a lake when it is frozen or covered in snow, which in "
+             "the Himalaya is about 5 months a year: to the formula, a snow-covered lake looks exactly like land. "
+             "So I trained a U-Net (a deep-learning model for images) to find the lake from what the picture shows: "
+             "its shape, its smooth flat surface and the valley around it.")
+    if Path("assets/unet_vs_ndwi.png").exists():
+        st.image("assets/unet_vs_ndwi.png",
+                 caption="Thulagi lake under snow. NDWI finds nothing; the U-Net, which never saw this lake "
+                         "during training, draws the outline almost exactly.")
+
+    cv = load_cross_validation()
+    if cv is not None:
+        methods = [m for m in ("ndwi", "mndwi", "rf", "unet") if m in cv.columns]
+        labels = {"ndwi": "NDWI (formula)", "mndwi": "MNDWI (tuned formula)",
+                  "rf": "Random Forest (pixel by pixel)", "unet": "U-Net"}
+        groups = {"1. clear autumn": "Clear autumn images", "2. winter, NDWI ok": "Winter, formula works",
+                  "3. winter, NDWI fails": "Frozen / snow-covered, formula fails"}
+        table = cv.groupby("group")[methods].mean()
+        table.loc["All images"] = cv[methods].mean()
+        table = table.rename(index=groups, columns=labels).round(2)
+        table.insert(0, "Images", cv.groupby("group").size().rename(index=groups).reindex(table.index)
+                     .fillna(len(cv)).astype(int))
+
+        hard = cv[cv["group"] == "3. winter, NDWI fails"].groupby("name")[methods].mean()
+        c1, c2, c3 = st.columns(3)
+        c1.metric("Frozen images: formula", f"{hard['ndwi'].mean():.2f}")
+        c2.metric("Frozen images: U-Net", f"{hard['unet'].mean():.2f}",
+                  delta=f"+{hard['unet'].mean() - hard['ndwi'].mean():.2f}")
+        c3.metric("Lakes where the U-Net wins", f"{(hard['unet'] > hard['ndwi']).sum()} of {len(hard)}")
+
+        st.markdown("**How well each method finds the lake** (IoU: overlap with the real outline, 1 = perfect). "
+                    f"All {cv['name'].nunique()} lakes were tested with 5-fold cross-validation: every lake was "
+                    "tested by a model that never saw it during training.")
+        st.dataframe(table, use_container_width=True)
+
+        if Path("assets/cross_validation_per_lake.png").exists():
+            st.image("assets/cross_validation_per_lake.png",
+                     caption="Frozen / snow-covered images, per lake. Each lake tested by a model that never saw it.")
+
+    st.markdown("""
+**How the model learned without anyone drawing lake outlines.** A lake doesn't move between October and March,
+it only freezes. So for each lake and year, the outline from the clear autumn image is the correct answer for every
+winter image of the same lake. That gave 895 training examples from 22 lakes.
+
+**Limits.** When the whole scene is covered in snow, the model sometimes guesses (Trishuli lake, Hongu 2 and
+Mugu lake are the weakest). It also assumes a lake keeps its autumn outline through winter, which is close but not
+exact. This is research in progress, not yet used for the lake measurements in the other tabs.
+""")
+
 # ---------------------------------------------------------------- about
 with tab_about:
     st.markdown("""
@@ -265,7 +327,9 @@ with tab_about:
 
 ### Checks against reality
 - **Galchi Bagar Resort**, damaged in the August 2026 flood → **HIGH** (9 m)
+- **Rasuwa Gadhi**, the border settlement hit in August 2026 → **MODERATE** (12 m)
 - **Betrawati** → **MODERATE** (19 m); the Trishuli river bridges → **HIGH**
+- Dhunche (district hospital, schools), high on a ridge → **low** (700–800 m above the river), as expected
 - Langtang trek lodges beside the river (**Lama Hotel**, **Bamboo**) → **HIGH**
 - The lake growth ranking matches ICIMOD's finding that the fastest-growing lakes are in the Koshi basin.
 
