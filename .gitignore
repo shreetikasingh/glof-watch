@@ -7,3 +7,5 @@ __pycache__/
 osm_rasuwa.json
 !assets/*.png
 !assets/*.png
+dataset/
+dataset.zip
